@@ -1,0 +1,8 @@
+# Analysis scripts, CNN_Consistency.ipynb and figures
+numpy
+pandas
+scipy
+scikit-learn>=1.0      # StratifiedGroupKFold
+torch                  # CNN_Consistency.ipynb
+matplotlib             # fig_*.py
+ipython                # CNN_Consistency.ipynb (display)

@@ -1,0 +1,7 @@
+# Experiment 1: SVM, CharCNN and XLM-R
+numpy
+pandas
+scikit-learn>=1.0      # StratifiedGroupKFold
+torch                  # CharCNN and XLM-R
+transformers           # XLM-R (xlmr_whole_stress.py)
+accelerate             # XLM-R (xlmr_whole_stress.py)
