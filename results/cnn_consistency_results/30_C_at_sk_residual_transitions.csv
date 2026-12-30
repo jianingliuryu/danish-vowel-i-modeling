@@ -1,0 +1,7 @@
+﻿leftclass_right3,gold_norm,prediction_norm,n_transition_errors,n_error_words,n_error_folds,examples,n_towards_dominant,n_towards_dominant_words,n_towards_dominant_folds,n_nonmodal_gold_rows,n_nonmodal_gold_words,n_residual_nonmodal_errors,transition,transition_error_rate
+C@sk,i,ɪ,58,58,5,"odalisk, elektrisk, episk, romantisk, didaktisk, slisk, geriatrisk, tornirisk, antarktisk, nationalromantisk, tamarisk, basilisk",58,58,5,64,63,63,i → ɪ,0.90625
+C@sk,e,ɪ,13,13,5,"bardisk, køledisk, tørfisk, hvalfisk, skyttefisk, vragfisk, piratfisk, flyvefisk, konsumfisk, harddisk, industrifisk, frysedisk",13,13,5,46,46,13,e → ɪ,0.2826086956521739
+C@sk,i,æ,3,3,2,"grisk, pengegrisk, irisk",0,0,0,64,63,63,i → æ,0.046875
+C@sk,i,e,2,1,1,pisk,0,0,0,64,63,63,i → e,0.03125
+C@sk,ḭː,ɪ,2,2,2,"partisk, upartisk",2,2,2,2,2,2,ḭː → ɪ,1.0
+C@sk,æ,ɪ,1,1,1,postfrisk,1,1,1,7,6,1,æ → ɪ,0.14285714285714285

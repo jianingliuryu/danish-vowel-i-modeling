@@ -1,0 +1,6 @@
+﻿dictionary_comparison_status,n_rows,n_word_targets,n_words
+no_multiple_dictionary_entry,4324,4179,4053
+unsupported_prediction_gold_supported,432,427,425
+dictionary_supported_alternative,126,123,123
+prediction_supported_gold_not_listed,52,52,52
+neither_gold_nor_prediction_supported,20,19,19

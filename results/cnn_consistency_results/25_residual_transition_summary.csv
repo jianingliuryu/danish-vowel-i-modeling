@@ -1,0 +1,595 @@
+﻿leftclass_right3,gold_norm,prediction_norm,n_transition_errors,n_error_words,n_error_folds,examples,n_towards_dominant,n_towards_dominant_words,n_towards_dominant_folds,n_nonmodal_gold_rows,n_nonmodal_gold_words,n_residual_nonmodal_errors,transition,transition_error_rate
+#@lan,ḭː,iː,1,1,1,iland,0,0,0,1,1,1,ḭː → iː,1.0
+#@ndu,i,e,1,1,1,induktor,1,1,1,1,1,1,i → e,1.0
+#@nge,ɛ,e,1,1,1,ingenue,1,1,1,1,1,1,ɛ → e,1.0
+#@nst,i,e,1,1,1,instruktor,1,1,1,2,2,1,i → e,0.5
+#@nte,ɛ,e,1,1,1,interiør,1,1,1,1,1,1,ɛ → e,1.0
+#@ntr,i,e,1,1,1,intrinsisk,1,1,1,1,1,1,i → e,1.0
+C@,i,ḭː,218,206,5,"mali, juni, jemini, regi, basmati, makaroni, blini, habibi, bianchi, kiki, tonni, huxi",218,206,5,236,224,218,i → ḭː,0.923728813559322
+C@,ɪ,ḭː,15,9,4,"spaghetti, båndspaghetti, tyggegummi, ventilgummi, skumgummi, vingummi, rågummi, gummi, boblegummi",15,9,4,16,10,15,ɪ → ḭː,0.9375
+C@a,iː,j,10,10,4,"maria, sharia, tanzania, malia, zofia, kia, sangria, sofia, jomfru maria, pizzeria",10,10,4,18,18,13,iː → j,0.5555555555555556
+C@a,iː,palatal_marker,3,3,2,"sophia, lucia, garcia",0,0,0,18,18,13,iː → palatal_marker,0.16666666666666666
+C@a,palatal_marker,j,2,2,2,"shia, chia",2,2,2,24,24,2,palatal_marker → j,0.08333333333333333
+C@a,ɪ,iː,2,2,2,"nutria, sylvia",0,0,0,7,7,7,ɪ → iː,0.2857142857142857
+C@a,ɪ,j,5,5,3,"monrovia, bolivia, livia, olivia, silvia",5,5,3,7,7,7,ɪ → j,0.7142857142857143
+C@al,i,j,7,4,3,"konsistorial, radial, bilabial, kolonial",0,0,0,11,7,7,i → j,0.6363636363636364
+C@al,ɪ,i,1,1,1,imperial,0,0,0,5,5,5,ɪ → i,0.2
+C@al,ɪ,j,4,4,3,"territorial, ækvatorial, bronkial, eksterritorial",0,0,0,5,5,5,ɪ → j,0.8
+C@alf,i,j,1,1,1,notarialforretning,0,0,0,2,2,1,i → j,0.5
+C@alf,ɪ,j,1,1,1,territorialfarvand,0,0,0,1,1,1,ɪ → j,1.0
+C@alh,i,j,2,2,2,"kolonialhandler, materialhandel",0,0,0,2,2,2,i → j,1.0
+C@ali,i,j,10,10,4,"kolonialisme, jovialitet, materialisme, materialisation, materialisering, trivialisering, kolonialistisk, dematerialisering, dematerialisere, nykolonialisme",0,0,0,19,19,10,i → j,0.5263157894736842
+C@ali,j,palatal_marker,1,1,1,bestialitet,1,1,1,8,8,1,j → palatal_marker,0.125
+C@ali,ɪ,i,2,2,2,"kulturimperialisme, imperialist",1,1,1,5,5,5,ɪ → i,0.4
+C@ali,ɪ,j,3,3,3,"imperialisme, eksterritorialitet, imperialistisk",0,0,0,5,5,5,ɪ → j,0.6
+C@alr,ɪ,j,2,2,2,"eksterritorialret, territorialret",0,0,0,2,2,2,ɪ → j,1.0
+C@an,i,j,5,5,4,"lian, meridian, valerian, guardian, median",5,5,4,6,6,5,i → j,0.8333333333333334
+C@an,iː,j,1,1,1,brian,1,1,1,2,2,1,iː → j,0.5
+C@an,ɪ,j,9,8,5,"vivian, dumrian, klodrian, slendrian, grobrian, adrian, paustian, grimrian",9,8,5,10,9,9,ɪ → j,0.9
+C@ane,i,j,7,7,3,"valeriane, indianer, mariane, indianerhøvding, rotarianer, apacheindianer, mayaindianer",0,0,0,14,14,9,i → j,0.5
+C@ane,i,palatal_marker,2,2,2,"fijianer, haitianer",0,0,0,14,14,9,i → palatal_marker,0.14285714285714285
+C@ane,palatal_marker,j,1,1,1,barthianer,0,0,0,13,13,1,palatal_marker → j,0.07692307692307693
+C@ane,ɪ,i,2,2,1,"løgstørianer, bolivianer",2,2,1,9,9,9,ɪ → i,0.2222222222222222
+C@ane,ɪ,j,7,7,2,"victorianer, nigerianer, jungianer, hillerødianer, ecuadorianer, freudianer, kollegianer",0,0,0,9,9,9,ɪ → j,0.7777777777777778
+C@ani,i,j,1,1,1,pianino,1,1,1,1,1,1,i → j,1.0
+C@ans,i,j,1,1,1,indiansk,0,0,0,3,3,1,i → j,0.3333333333333333
+C@ans,ɪ,i,1,1,1,boliviansk,0,0,0,6,6,6,ɪ → i,0.16666666666666666
+C@ans,ɪ,j,5,5,3,"vegetariansk, floridiansk, nigeriansk, liberiansk, cambodiansk",5,5,3,6,6,6,ɪ → j,0.8333333333333334
+C@as,aɪ,iː,1,1,1,bias,0,0,0,1,1,1,aɪ → iː,1.0
+C@ast,i,j,2,2,1,"diastole, diastolisk",0,0,0,2,2,2,i → j,1.0
+C@ast,j,i,1,1,1,kiastisk,1,1,1,1,1,1,j → i,1.0
+C@at,i,j,3,3,1,"rabiat, kommissariat, dramaturgiat",0,0,0,3,3,3,i → j,1.0
+C@at,ɪ,i,3,3,3,"proletariat, vikariat, antikvariat",3,3,3,4,4,4,ɪ → i,0.75
+C@at,ɪ,j,1,1,1,pjalteproletariat,0,0,0,4,4,4,ɪ → j,0.25
+C@ate,j,i,1,1,1,tagliatelle,1,1,1,1,1,1,j → i,1.0
+C@ati,i,palatal_marker,1,1,1,initiativ,1,1,1,3,3,1,i → palatal_marker,0.3333333333333333
+C@ati,ɪ,j,2,2,2,"variation, samvariation",0,0,0,2,2,2,ɪ → j,1.0
+C@ato,ɪ,i,1,1,1,diatonisk,1,1,1,1,1,1,ɪ → i,1.0
+C@atr,i,j,5,5,2,"psykiatrisk, geriatrisk, distriktspsykiatrisk, pædiatrisk, børnepsykiatrisk",5,5,2,5,5,5,i → j,1.0
+C@atr,j,i,4,4,1,"geriatri, psykiatri, børnepsykiatri, distriktspsykiatri",4,4,1,6,6,4,j → i,0.6666666666666666
+C@b,i,ḭː,7,7,5,"rib, pib, grib, lammegrib, hib, ådselgrib, gib",7,7,5,7,7,7,i → ḭː,1.0
+C@be,ḭː,iː,1,1,1,afslibe,1,1,1,15,15,1,ḭː → iː,0.06666666666666667
+C@bel,i,iː,1,1,1,libelle,0,0,0,2,2,2,i → iː,0.5
+C@bel,i,ḭː,1,1,1,decibel,1,1,1,2,2,2,i → ḭː,0.5
+C@ben,i,iː,1,1,1,skribent,0,0,0,1,1,1,i → iː,1.0
+C@ben,iː,ḭː,1,1,1,hjertegribende,0,0,0,2,2,1,iː → ḭː,0.5
+C@ben,ḭː,iː,1,1,1,indgribende,0,0,0,1,1,1,ḭː → iː,1.0
+C@ber,i,iː,1,1,1,glassliberi,0,0,0,11,11,2,i → iː,0.09090909090909091
+C@ber,i,ḭː,1,1,1,friberg,1,1,1,11,11,2,i → ḭː,0.09090909090909091
+C@ber,iː,ḭː,4,4,3,"deltasliber, excentersliber, vinkelsliber, griber",1,1,1,14,14,4,iː → ḭː,0.2857142857142857
+C@ber,ḭː,i,1,1,1,fiberoptik,1,1,1,26,24,8,ḭː → i,0.038461538461538464
+C@ber,ḭː,iː,7,7,3,"fiberfattig, fiberrig, fibersprængning, ribergaard, tiberen, riber, fiber",0,0,0,26,24,8,ḭː → iː,0.2692307692307692
+C@bet,i,iː,3,3,3,"tibetaner, tibet, bibetydning",3,3,3,5,5,3,i → iː,0.6
+C@bni,i,ḭː,1,1,1,ribning,1,1,1,1,1,1,i → ḭː,1.0
+C@bni,iː,i,1,1,1,knibning,0,0,0,3,3,3,iː → i,0.3333333333333333
+C@bni,iː,ḭː,2,2,1,"stribning, slibning",2,2,1,3,3,3,iː → ḭː,0.6666666666666666
+C@bre,ḭː,i,1,1,1,langfibret,1,1,1,1,1,1,ḭː → i,1.0
+C@bri,iː,i,1,1,1,ekslibris,1,1,1,3,3,1,iː → i,0.3333333333333333
+C@c,ɪ,i,4,4,3,"tonic, metallic, grapetonic, skintonic",4,4,3,4,4,4,ɪ → i,1.0
+C@ce,aɪ,iː,4,1,1,slice,4,1,1,6,3,4,aɪ → iː,0.6666666666666666
+C@ce,i,aɪ,1,1,1,alice,0,0,0,9,7,5,i → aɪ,0.1111111111111111
+C@ce,i,iː,2,2,1,"borgerservice, kundeservice",2,2,1,9,7,5,i → iː,0.2222222222222222
+C@ce,i,ḭː,2,1,1,service,0,0,0,9,7,5,i → ḭː,0.2222222222222222
+C@cer,ɪ,i,2,2,2,"prognosticere, prognosticering",2,2,2,2,2,2,ɪ → i,1.0
+C@ch,e,i,1,1,1,fich,1,1,1,1,1,1,e → i,1.0
+C@che,e,i,1,1,1,blicher,1,1,1,1,1,1,e → i,1.0
+C@che,ɪ,i,1,1,1,gummicheck,1,1,1,1,1,1,ɪ → i,1.0
+C@cie,ḭː,i,1,1,1,indicie,1,1,1,1,1,1,ḭː → i,1.0
+C@cin,ḭː,i,2,2,1,"ricinus, ricinusolie",2,2,1,2,2,2,ḭː → i,1.0
+C@cis,ḭː,i,1,1,1,patricisk,1,1,1,1,1,1,ḭː → i,1.0
+C@ck,ɪ,i,1,1,1,jannick,1,1,1,1,1,1,ɪ → i,1.0
+C@d,ḭː,i,1,1,1,mitid,1,1,1,1,1,1,ḭː → i,1.0
+C@dde,e,eː,5,5,3,"stillesidden, foresiddende, oversidder, indsidder, pælesidder",0,0,0,6,6,6,e → eː,0.8333333333333334
+C@dde,e,i,1,1,1,eftersidder,1,1,1,6,6,6,e → i,0.16666666666666666
+C@dde,eː,e,1,1,1,siddekomfort,0,0,0,11,11,4,eː → e,0.09090909090909091
+C@dde,eː,i,3,3,2,"siddemøbel, siddeplads, hugsiddende",3,3,2,11,11,4,eː → i,0.2727272727272727
+C@dde,iː,e,1,1,1,spidde,0,0,0,1,1,1,iː → e,1.0
+C@dde,ḭː,e,3,3,2,"brændvidde, synsvidde, spændvidde",0,0,0,9,9,9,ḭː → e,0.3333333333333333
+C@dde,ḭː,i,6,6,3,"hørevidde, livvidde, vidde, rækkevidde, sporvidde, skudvidde",6,6,3,9,9,9,ḭː → i,0.6666666666666666
+C@de,i,iː,6,6,3,"forvride, skævvride, pide, afsvide, overskride, bestride",6,6,3,18,18,6,i → iː,0.3333333333333333
+C@den,iː,i,7,7,4,"elementærviden, videnskabshistorie, almenviden, forhåndsviden, videnskabsfolk, paratviden, grundviden",7,7,4,54,51,7,iː → i,0.12962962962962962
+C@deo,i,iː,2,2,2,"chefideolog, videotek",0,0,0,6,6,2,i → iː,0.3333333333333333
+C@der,aɪ,i,2,2,2,"æblecider, insiderhandel",2,2,2,4,4,3,aɪ → i,0.5
+C@der,aɪ,iː,1,1,1,cider,0,0,0,4,4,3,aɪ → iː,0.25
+C@der,iː,i,6,6,5,"alletiders, alle tiders, somme tider, sommetider, hebriderne, medviderisk",6,6,5,16,16,6,iː → i,0.375
+C@des,i,iː,2,2,2,"afsides, afsidesliggende",2,2,2,2,2,2,i → iː,1.0
+C@det,i,iː,1,1,1,bidet,1,1,1,3,3,1,i → iː,0.3333333333333333
+C@dig,iː,i,7,7,5,"grundlovsstridig, smidig, fornuftsstridig, smidighed, usmidig, smidiggørelse, forfatningsstridig",7,7,5,11,11,7,iː → i,0.6363636363636364
+C@dni,e,i,3,3,2,"eftersidning, pælesidning, oversidning",3,3,2,3,3,3,e → i,1.0
+C@dsb,e,i,2,2,1,"spidsbue, spidsbryst",2,2,1,7,7,2,e → i,0.2857142857142857
+C@dsf,e,i,1,1,1,spidsformulere,1,1,1,5,5,1,e → i,0.2
+C@dsk,e,i,1,1,1,spidskandidat,1,1,1,4,4,1,e → i,0.25
+C@dsr,e,i,1,1,1,spidsrod,1,1,1,2,2,1,e → i,0.5
+C@dss,e,i,1,1,1,spidssnudet,1,1,1,1,1,1,e → i,1.0
+C@dst,e,i,5,5,2,"skyldbevidst, kvalitetsbevidst, bevidstløs, bevidstgørelse, forbrugerbevidst",5,5,2,13,13,5,e → i,0.38461538461538464
+C@dst,i,e,3,2,1,"sidst, sidstedag",3,2,1,12,11,3,i → e,0.25
+C@dte,i,e,2,2,2,"hvidtekost, hvidte",2,2,2,7,7,2,i → e,0.2857142857142857
+C@dts,i,e,2,2,1,"vidtspændende, vidtskuende",2,2,1,4,4,2,i → e,0.5
+C@e,i,ḭː,1,1,1,hippie,0,0,0,50,50,49,i → ḭː,0.02
+C@e,i,j,40,40,5,"dannie, sandie, antonie, ronnie, jennie, maggie, caddie, ellie, cindie, vickie, billie, freddie",0,0,0,50,50,49,i → j,0.8
+C@e,i,palatal_marker,7,7,4,"lissie, jessie, lizzie, susie, sussie, jersie, sortie",0,0,0,50,50,49,i → palatal_marker,0.14
+C@e,i,ɪ,1,1,1,curie,1,1,1,50,50,49,i → ɪ,0.02
+C@e,iː,ḭː,6,4,3,"kælvekvie, kvie, die, salvie",0,0,0,12,9,7,iː → ḭː,0.5
+C@e,iː,palatal_marker,1,1,1,tie,0,0,0,12,9,7,iː → palatal_marker,0.08333333333333333
+C@e,ḭː,iː,2,2,2,"vie, mie",0,0,0,34,33,8,ḭː → iː,0.058823529411764705
+C@e,ḭː,j,3,3,2,"sofie, annesofie, ægtevie",0,0,0,34,33,8,ḭː → j,0.08823529411764706
+C@e,ḭː,palatal_marker,1,1,1,fortie,0,0,0,34,33,8,ḭː → palatal_marker,0.029411764705882353
+C@e,ḭː,ɪ,2,1,1,ingridmarie,2,1,1,34,33,8,ḭː → ɪ,0.058823529411764705
+C@e,j,ḭː,1,1,1,endivie,0,0,0,138,128,2,j → ḭː,0.007246376811594203
+C@e,j,palatal_marker,1,1,1,hostie,0,0,0,138,128,2,j → palatal_marker,0.007246376811594203
+C@el,i,j,4,3,3,"mikrobiel, triviel, ceremoniel",0,0,0,12,10,10,i → j,0.3333333333333333
+C@el,i,ɪ,6,5,2,"klimakteriel, industriel, krigsmateriel, materiel, postindustriel",0,0,0,12,10,10,i → ɪ,0.5
+C@el,ḭː,i,1,1,1,biel,0,0,0,4,4,2,ḭː → i,0.25
+C@el,ḭː,palatal_marker,1,1,1,thiel,1,1,1,4,4,2,ḭː → palatal_marker,0.25
+C@el,j,ḭː,1,1,1,adverbiel,0,0,0,7,7,1,j → ḭː,0.14285714285714285
+C@els,e,i,1,1,1,connie nielsen,0,0,0,11,11,5,e → i,0.09090909090909091
+C@els,e,iː,1,1,1,nielson,0,0,0,11,11,5,e → iː,0.09090909090909091
+C@els,e,ḭː,2,2,2,"niels, møller-nielsen",2,2,2,11,11,5,e → ḭː,0.18181818181818182
+C@els,e,j,1,1,1,niels-christian,0,0,0,11,11,5,e → j,0.09090909090909091
+C@els,ḭː,palatal_marker,2,2,2,"fortielse, thielsen",0,0,0,8,8,2,ḭː → palatal_marker,0.25
+C@en,ḭː,j,1,1,1,wien,1,1,1,3,3,2,ḭː → j,0.3333333333333333
+C@en,ḭː,palatal_marker,1,1,1,krigsstien,0,0,0,3,3,2,ḭː → palatal_marker,0.3333333333333333
+C@en,ɪ,j,2,2,2,"sibirien, bosnien",2,2,2,6,6,2,ɪ → j,0.3333333333333333
+C@end,iː,palatal_marker,1,1,1,tiende,0,0,0,1,1,1,iː → palatal_marker,1.0
+C@ene,i,j,1,1,1,alienere,0,0,0,1,1,1,i → j,1.0
+C@ens,i,j,3,3,1,"audiens, ingrediens, audienssøgende",3,3,1,3,3,3,i → j,1.0
+C@ent,i,j,6,6,3,"klientgørelse, bistandsklient, postekspedient, klientel, ekspedient, gradient",0,0,0,8,8,6,i → j,0.75
+C@ent,j,ɪ,2,2,1,"orientaler, nærorientalsk",0,0,0,4,4,2,j → ɪ,0.5
+C@ent,ɪ,j,3,3,2,"orient, orientere, samtidsorientering",0,0,0,12,12,3,ɪ → j,0.25
+C@er,i,ḭː,2,2,2,"skotskterrier, terrier",0,0,0,9,9,6,i → ḭː,0.2222222222222222
+C@er,i,j,3,3,3,"malier, arier, imponderabilier",3,3,3,9,9,6,i → j,0.3333333333333333
+C@er,i,ɪ,1,1,1,foxterrier,0,0,0,9,9,6,i → ɪ,0.1111111111111111
+C@er,iː,j,1,1,1,gnier,1,1,1,2,2,1,iː → j,0.5
+C@er,ḭː,iː,1,1,1,trier,0,0,0,8,8,4,ḭː → iː,0.125
+C@er,ḭː,j,2,2,2,"forbier, nier",2,2,2,8,8,4,ḭː → j,0.25
+C@er,ḭː,palatal_marker,1,1,1,tier,0,0,0,8,8,4,ḭː → palatal_marker,0.125
+C@er,palatal_marker,j,1,1,1,algier,1,1,1,16,16,1,palatal_marker → j,0.0625
+C@er,ɪ,j,4,4,2,"belgier, caribier, liberier, nubier",4,4,2,4,4,4,ɪ → j,1.0
+C@ere,i,ḭː,1,1,1,lynkarriere,0,0,0,24,24,13,i → ḭː,0.041666666666666664
+C@ere,i,j,10,10,5,"samvariere, parodiere, progrediere, subsidiere, radiere, plagiere, liere, sprogbarriere, mediere, regrediere",10,10,5,24,24,13,i → j,0.4166666666666667
+C@ere,i,ɪ,2,2,1,"karriereræs, karrierekvinde",0,0,0,24,24,13,i → ɪ,0.08333333333333333
+C@ere,ɪ,i,2,2,2,"vikariere, injurierende",0,0,0,6,6,4,ɪ → i,0.3333333333333333
+C@ere,ɪ,ḭː,1,1,1,ferierejsende,0,0,0,6,6,4,ɪ → ḭː,0.16666666666666666
+C@ere,ɪ,j,1,1,1,injuriere,1,1,1,6,6,4,ɪ → j,0.16666666666666666
+C@eri,i,j,4,4,2,"subsidiering, liering, gnieri, parodiering",0,0,0,7,7,4,i → j,0.5714285714285714
+C@eri,ɪ,i,1,1,1,vikariering,0,0,0,1,1,1,ɪ → i,1.0
+C@es,i,j,2,2,2,"davies, accessories",0,0,0,2,2,2,i → j,1.0
+C@es,ɪ,ḭː,1,1,1,caries,1,1,1,1,1,1,ɪ → ḭː,1.0
+C@ese,iː,ḭː,1,1,1,wiese,1,1,1,3,3,2,iː → ḭː,0.3333333333333333
+C@ese,iː,j,1,1,1,gliese,0,0,0,3,3,2,iː → j,0.3333333333333333
+C@et,i,iː,1,1,1,piet,0,0,0,7,7,5,i → iː,0.14285714285714285
+C@et,i,ḭː,2,2,2,"renseserviet, papirserviet",2,2,2,7,7,5,i → ḭː,0.2857142857142857
+C@et,i,j,2,2,1,"dækkeserviet, fugtserviet",0,0,0,7,7,5,i → j,0.2857142857142857
+C@et,ḭː,e,1,1,1,uindviet,0,0,0,7,7,5,ḭː → e,0.14285714285714285
+C@et,ḭː,j,3,3,2,"slovakiet, tjekkiet, lombardiet",0,0,0,7,7,5,ḭː → j,0.42857142857142855
+C@et,ḭː,ɪ,1,1,1,manchuriet,0,0,0,7,7,5,ḭː → ɪ,0.14285714285714285
+C@ete,ɪ,j,1,1,1,laboratorieteknik,0,0,0,1,1,1,ɪ → j,1.0
+C@eve,i,ḭː,1,1,1,sievers,0,0,0,1,1,1,i → ḭː,1.0
+C@ffe,æ,i,2,2,2,"salonriffel, riffelkugle",2,2,2,5,5,2,æ → i,0.4
+C@fic,ɪ,i,2,2,1,"glorificere, glorificering",2,2,1,2,2,2,ɪ → i,1.0
+C@fik,ɪ,i,1,1,1,glorifikation,1,1,1,1,1,1,ɪ → i,1.0
+C@fle,i,e,1,1,1,fifle,0,0,0,1,1,1,i → e,1.0
+C@ft,e,i,5,4,2,"stift, limstift, vift, slagstift",0,0,0,8,7,5,e → i,0.625
+C@ft,i,e,1,1,1,bleskift,0,0,0,60,56,1,i → e,0.016666666666666666
+C@fte,e,i,3,3,2,"urostifter, viftesvamp, viftepalme",3,3,2,22,21,3,e → i,0.13636363636363635
+C@ftt,e,i,1,1,1,stifttand,0,0,0,1,1,1,e → i,1.0
+C@g,aɪ,iː,1,1,1,mig,0,0,0,3,3,1,aɪ → iː,0.3333333333333333
+C@g,e,ḭː,1,1,1,big,0,0,0,1,1,1,e → ḭː,1.0
+C@g,i,iː,1,1,1,kig,0,0,0,10,10,10,i → iː,0.1
+C@g,i,ḭː,5,5,3,"rig, gig, zig, frankrig, pig",0,0,0,10,10,10,i → ḭː,0.5
+C@g,i,ɪ,4,4,3,"venedig, pfennig, indkig, udkig",4,4,3,10,10,10,i → ɪ,0.4
+C@g,ḭː,aɪ,4,2,1,"lig, smig",0,0,0,105,97,24,ḭː → aɪ,0.0380952380952381
+C@g,ḭː,ɪ,20,20,5,"stig, farverig, lærerig, væskerig, detaljerig, børnerig, kludetæppeforlig, udbytterig, talrig, traditionsrig, perspektivrig, himmerig",20,20,5,105,97,24,ḭː → ɪ,0.19047619047619047
+C@g,æ,ɪ,1,1,1,borerig,1,1,1,2,2,1,æ → ɪ,0.5
+C@gar,ɪ,i,1,1,1,forskelligartet,1,1,1,1,1,1,ɪ → i,1.0
+C@gdo,iː,i,1,1,1,detaljerigdom,0,0,0,1,1,1,iː → i,1.0
+C@ge,iː,ḭː,1,1,1,endsige,1,1,1,16,14,1,iː → ḭː,0.0625
+C@ge,ḭː,iː,15,15,4,"beskadige, billige, forevige, bemyndige, undvige, bevillige, begunstige, bemægtige, vanhellige, forlige, forherlige, berolige",15,15,4,41,41,15,ḭː → iː,0.36585365853658536
+C@ge,ɪ,iː,2,2,2,"sverige, forrige",2,2,2,4,4,4,ɪ → iː,0.5
+C@ge,ɪ,ḭː,2,2,1,"erkyndige, hundige",0,0,0,4,4,4,ɪ → ḭː,0.5
+C@gel,ɪ,ḭː,2,2,1,"bemyndigelse, erkyndigelse",2,2,1,2,2,2,ɪ → ḭː,1.0
+C@gen,i,ḭː,4,4,1,"intelligens, toksigen, værdigenstand, derigennem",0,0,0,5,5,4,i → ḭː,0.8
+C@gen,iː,ḭː,1,1,1,ørefigen,0,0,0,10,9,1,iː → ḭː,0.1
+C@gen,ḭː,iː,3,3,2,"megetsigende, gedigen, opadstigende",1,1,1,6,6,4,ḭː → iː,0.5
+C@gen,ḭː,ɪ,1,1,1,selvforherligende,0,0,0,6,6,4,ḭː → ɪ,0.16666666666666666
+C@ger,i,iː,1,1,1,svigerinde,0,0,0,19,19,3,i → iː,0.05263157894736842
+C@ger,i,ḭː,2,2,1,"navigere, omdirigere",2,2,1,19,19,3,i → ḭː,0.10526315789473684
+C@ger,iː,ḭː,5,5,4,"nejsiger, indsiger, jasiger, ligervis, småpiger",2,2,2,19,19,5,iː → ḭː,0.2631578947368421
+C@ger,ḭː,i,1,1,1,vigerslev allé,1,1,1,17,17,8,ḭː → i,0.058823529411764705
+C@ger,ḭː,iː,7,7,2,"smiger, vigerslev, nigersk, niger, svigerdatter, svigersøn, brunsviger",0,0,0,17,17,8,ḭː → iː,0.4117647058823529
+C@ges,i,iː,2,1,1,ligesom,2,1,1,2,1,2,i → iː,1.0
+C@get,a,ḭː,2,2,2,"bidragsberettiget, fradragsberettiget",2,2,2,2,2,2,a → ḭː,1.0
+C@get,iː,ḭː,2,2,2,"sypigetips, prestigetab",2,2,2,7,7,2,iː → ḭː,0.2857142857142857
+C@gge,i,e,8,8,5,"kigge, posekigger, kigger, smugkigge, vindueskigger, wiggers, pigget, knigge",8,8,5,8,8,8,i → e,1.0
+C@ghe,i,aɪ,2,2,2,"lighed, lighedstegn",0,0,0,6,6,6,i → aɪ,0.3333333333333333
+C@ghe,i,ɪ,4,4,2,"ulighed, stemmelighed, åndrighed, beskyttelseslighed",4,4,2,6,6,6,i → ɪ,0.6666666666666666
+C@gho,iː,ɪ,1,1,1,righoldig,1,1,1,2,2,1,iː → ɪ,0.5
+C@gne,aɪ,e,1,1,1,chefdesigner,0,0,0,4,4,1,aɪ → e,0.25
+C@gne,i,e,1,1,1,designering,0,0,0,12,11,2,i → e,0.08333333333333333
+C@gne,i,iː,1,1,1,vignet,0,0,0,12,11,2,i → iː,0.08333333333333333
+C@gne,iː,aɪ,1,1,1,signe,0,0,0,6,5,3,iː → aɪ,0.16666666666666666
+C@gne,iː,i,1,1,1,signe,0,0,0,6,5,3,iː → i,0.16666666666666666
+C@gne,iː,ḭː,1,1,1,lignelse,1,1,1,6,5,3,iː → ḭː,0.16666666666666666
+C@gne,ḭː,e,1,1,1,dødlignende,0,0,0,4,4,1,ḭː → e,0.25
+C@gni,i,iː,2,2,1,"signifikans, lignin",2,2,1,4,4,2,i → iː,0.5
+C@gni,iː,ḭː,5,5,3,"værdistigning, kursstigning, lønstigning, grundværdistigning, andengradsligning",5,5,3,8,8,5,iː → ḭː,0.625
+C@gni,ḭː,iː,4,4,1,"indstigning, bestigning, nedstigning, bjergbestigning",4,4,1,7,7,6,ḭː → iː,0.5714285714285714
+C@gni,ḭː,ɪ,2,2,1,"udligning, påligning",0,0,0,7,7,6,ḭː → ɪ,0.2857142857142857
+C@gni,æ,iː,1,1,1,rigning,0,0,0,2,2,2,æ → iː,0.5
+C@gni,æ,ḭː,1,1,1,afrigning,0,0,0,2,2,2,æ → ḭː,0.5
+C@gre,ḭː,i,1,1,1,indsmigre,1,1,1,2,2,2,ḭː → i,0.5
+C@gre,ḭː,iː,1,1,1,indsmigrende,1,1,1,2,2,2,ḭː → iː,0.5
+C@gre,ɪ,i,2,2,2,"offentligretlig, billigrejse",1,1,1,3,3,2,ɪ → i,0.6666666666666666
+C@gsk,i,iː,1,1,1,pigsko,0,0,0,3,3,2,i → iː,0.3333333333333333
+C@gsk,i,ɪ,1,1,1,kongerigsk,1,1,1,3,3,2,i → ɪ,0.3333333333333333
+C@gsk,ḭː,ɪ,1,1,1,forligskvinde,1,1,1,3,3,1,ḭː → ɪ,0.3333333333333333
+C@gsk,ɪ,i,1,1,1,arrigskab,0,0,0,1,1,1,ɪ → i,1.0
+C@gt,i,e,2,2,2,"leddegigt, gigt",2,2,2,5,5,5,i → e,0.4
+C@gt,i,æ,2,2,2,"gerigt, dørgerigt",0,0,0,5,5,5,i → æ,0.4
+C@gt,i,ɪ,1,1,1,slidgigt,0,0,0,5,5,5,i → ɪ,0.2
+C@gt,ɪ,e,9,9,5,"sødeligt, gladeligt, morderligt, følgeligt, klogeligt, unægteligt, retteligt, døgenigt, endeligt",9,9,5,10,10,9,ɪ → e,0.9
+C@gte,ḭː,e,1,1,1,afvigte,1,1,1,1,1,1,ḭː → e,1.0
+C@gts,ɪ,e,2,2,2,"fjendtligtsindet, venligtsindet",2,2,2,2,2,2,ɪ → e,1.0
+C@gvi,iː,e,1,1,1,smigvinkel,0,0,0,1,1,1,iː → e,1.0
+C@k,e,i,12,11,4,"falkeblik, jackstik, slutblik, usb-stik, nik, scartstik, dik, mik, mukkebik, øjeblik, vatpik",12,11,4,67,62,12,e → i,0.1791044776119403
+C@k,æ,i,1,1,1,møtrik,1,1,1,50,47,1,æ → i,0.02
+C@k,ɪ,i,4,4,4,"fannik, jannik, svend-erik, niels-erik",4,4,4,10,10,7,ɪ → i,0.4
+C@k,ɪ,æ,3,3,3,"erik, hans-erik, knud-erik",0,0,0,10,10,7,ɪ → æ,0.3
+C@ka,ɪ,i,7,7,4,"erika, amerika, latinamerika, sydamerika, centralamerika, nordamerika, mellemamerika",7,7,4,7,7,7,ɪ → i,1.0
+C@kal,ɪ,æ,1,1,1,erikalyng,0,0,0,1,1,1,ɪ → æ,1.0
+C@kan,æ,i,1,1,1,krikand,1,1,1,2,2,1,æ → i,0.5
+C@kan,ɪ,i,2,2,2,"panamerikanisme, amerikanisme",2,2,2,2,2,2,ɪ → i,1.0
+C@kas,e,i,1,1,1,slikasparges,1,1,1,1,1,1,e → i,1.0
+C@ke,aɪ,i,1,1,1,klondike,1,1,1,5,4,2,aɪ → i,0.2
+C@ke,aɪ,æ,1,1,1,strike,0,0,0,5,4,2,aɪ → æ,0.2
+C@ke,iː,aɪ,1,1,1,klike,0,0,0,1,1,1,iː → aɪ,1.0
+C@ke,ɪ,aɪ,1,1,1,sønnike,0,0,0,6,6,5,ɪ → aɪ,0.16666666666666666
+C@ke,ɪ,i,1,1,1,lollike,1,1,1,6,6,5,ɪ → i,0.16666666666666666
+C@ke,ɪ,silent,3,3,3,"ræddike, maddike, japanræddike",0,0,0,6,6,5,ɪ → silent,0.5
+C@kel,ɪ,i,2,2,2,"fennikel, fennikelknold",2,2,2,2,2,2,ɪ → i,1.0
+C@ken,i,æ,1,1,1,frikende,0,0,0,1,1,1,i → æ,1.0
+C@ker,palatal_marker,silent,1,1,1,prædiker,0,0,0,1,1,1,palatal_marker → silent,1.0
+C@ker,ɪ,i,39,39,5,"gnostiker, platoniker, idylliker, empiriker, metodiker, melankoliker, magiker, kliniker, polemiker, komiker, maniker, kemiker",39,39,5,50,50,41,ɪ → i,0.78
+C@ker,ɪ,silent,1,1,1,kernefysiker,0,0,0,50,50,41,ɪ → silent,0.02
+C@ker,ɪ,æ,1,1,1,lyriker,0,0,0,50,50,41,ɪ → æ,0.02
+C@kke,i,e,28,28,5,"kvikke, smugkikke, posekikker, opkvikker, moderskikkelse, kikkertundersøgelse, beskikke, uskikket, stenpikker, tilskikkelse, skikket, tilskikke",28,28,5,33,33,28,i → e,0.8484848484848485
+C@kle,i,e,1,1,1,praktikleder,1,1,1,1,1,1,i → e,1.0
+C@kli,i,e,1,1,1,siklinge,1,1,1,3,2,1,i → e,0.3333333333333333
+C@kni,i,e,1,1,1,opkvikning,0,0,0,1,1,1,i → e,1.0
+C@kol,e,i,3,3,2,"nikolai, nikolaj coster-waldau, nikolaj",3,3,2,5,5,3,e → i,0.6
+C@kon,ɪ,i,1,1,1,perikon,1,1,1,1,1,1,ɪ → i,1.0
+C@ks,e,i,1,1,1,kniks,1,1,1,5,4,1,e → i,0.2
+C@ks,i,e,1,1,1,præfiks,1,1,1,6,6,1,i → e,0.16666666666666666
+C@ks,ɪ,e,3,2,2,"mastiks, appendiks",0,0,0,3,2,3,ɪ → e,1.0
+C@kse,i,e,7,7,2,"fikserbar, fikserbad, personfikseret, fiksere, fiksering, kiksekage, fikserbillede",7,7,2,7,7,7,i → e,1.0
+C@kse,ɪ,æ,2,2,2,"eriksen, christian eriksen",0,0,0,2,2,2,ɪ → æ,1.0
+C@kst,ɪ,æ,1,1,1,erikstrup,0,0,0,1,1,1,ɪ → æ,1.0
+C@kt,i,e,4,3,3,"storkonflikt, edikt, relikt",0,0,0,4,3,4,i → e,1.0
+C@kti,e,i,1,1,1,benediktiner,1,1,1,1,1,1,e → i,1.0
+C@kum,ɪ,i,1,1,1,pædagogikum,1,1,1,1,1,1,ɪ → i,1.0
+C@kvi,ḭː,i,3,2,2,"relikvieskrin, relikvie",3,2,2,3,2,3,ḭː → i,1.0
+C@l,e,ḭː,24,23,5,"halspastil, saltpastil, bagtil, hidtil, udadtil, hidindtil, opadtil, dertil, hertil, nedentil, nedadtil, oventil",24,23,5,112,108,24,e → ḭː,0.21428571428571427
+C@l,i,ḭː,23,23,5,"hil, pistil, bodil, ejgil, paskvil, bertil, eskil, papil, pupil, torkil, mandril, postil",23,23,5,24,24,23,i → ḭː,0.9583333333333334
+C@l,æ,ḭː,1,1,1,dril,1,1,1,1,1,1,æ → ḭː,1.0
+C@lan,iː,i,1,1,1,milan,1,1,1,1,1,1,iː → i,1.0
+C@lat,ɪ,i,2,1,1,gummilatex,2,1,1,2,1,2,ɪ → i,1.0
+C@lba,ḭː,e,1,1,1,ventilbasun,1,1,1,1,1,1,ḭː → e,1.0
+C@lbe,i,e,2,2,1,"gilberg, paskvilbeslag",2,2,1,3,3,2,i → e,0.6666666666666666
+C@ld,e,i,1,1,1,skild,1,1,1,1,1,1,e → i,1.0
+C@lde,ḭː,i,2,2,2,"senildemens, senildement",2,2,2,2,2,2,ḭː → i,1.0
+C@ldp,i,e,1,1,1,spildplads,1,1,1,1,1,1,i → e,1.0
+C@le,aɪ,iː,1,1,1,mile,1,1,1,1,1,1,aɪ → iː,1.0
+C@le,i,iː,1,1,1,cantabile,1,1,1,3,2,3,i → iː,0.3333333333333333
+C@le,i,ḭː,2,1,1,faksimile,0,0,0,3,2,3,i → ḭː,0.6666666666666666
+C@le,ḭː,e,1,1,1,udspile,0,0,0,5,5,1,ḭː → e,0.2
+C@leg,i,ḭː,1,1,1,privilegium,0,0,0,3,3,1,i → ḭː,0.3333333333333333
+C@len,ḭː,i,1,1,1,tililende,1,1,1,1,1,1,ḭː → i,1.0
+C@ler,iː,i,1,1,1,kilerem,1,1,1,4,4,1,iː → i,0.25
+C@ler,ḭː,i,2,2,2,"tamiler, fodhviler",2,2,2,4,4,4,ḭː → i,0.5
+C@ler,ḭː,iː,2,2,2,"krakiler, kurilerne",0,0,0,4,4,4,ḭː → iː,0.5
+C@let,iː,i,1,1,1,hviletid,1,1,1,3,3,1,iː → i,0.3333333333333333
+C@let,ḭː,e,1,1,1,opspilet,0,0,0,3,3,3,ḭː → e,0.3333333333333333
+C@let,ḭː,i,1,1,1,overilet,1,1,1,3,3,3,ḭː → i,0.3333333333333333
+C@let,ḭː,iː,1,1,1,storstilet,0,0,0,3,3,3,ḭː → iː,0.3333333333333333
+C@lfo,iː,e,2,2,2,"pilformet, stilforvirring",2,2,2,2,2,2,iː → e,1.0
+C@lfr,iː,e,1,1,1,bilfri,1,1,1,1,1,1,iː → e,1.0
+C@lfæ,iː,e,1,1,1,bilfærge,1,1,1,1,1,1,iː → e,1.0
+C@lgr,i,e,2,2,1,"pilgrim, pilgrimsfærd",2,2,1,3,3,2,i → e,0.6666666666666666
+C@li,iː,i,1,1,1,swahili,1,1,1,1,1,1,iː → i,1.0
+C@lia,ḭː,i,1,1,1,imponderabilia,1,1,1,4,4,1,ḭː → i,0.25
+C@lie,ḭː,i,3,3,3,"vigilie, homilie, imponderabilier",3,3,3,10,10,3,ḭː → i,0.3
+C@lin,iː,i,1,1,1,filing,0,0,0,1,1,1,iː → i,1.0
+C@lis,e,i,2,2,2,"tilisning, tilise",2,2,2,2,2,2,e → i,1.0
+C@lis,iː,i,1,1,1,bilis,1,1,1,1,1,1,iː → i,1.0
+C@lje,ḭː,i,1,1,1,profiljern,1,1,1,1,1,1,ḭː → i,1.0
+C@lke,i,e,3,3,3,"wilkens, wilke, pilke",3,3,3,6,6,3,i → e,0.5
+C@ll,ɪ,i,1,1,1,sangill,1,1,1,1,1,1,ɪ → i,1.0
+C@lla,e,i,3,3,2,"lilla, lyslilla, mørklilla",3,3,2,13,13,3,e → i,0.23076923076923078
+C@lla,iː,e,1,1,1,stillag,0,0,0,1,1,1,iː → e,1.0
+C@lle,i,e,53,51,5,"destilleri, lille, schiller, oscillere, snudebille, køllebille, destillering, lillerød, lilleslem, andenklassesbillet, gødningsbille, bombarderbille",53,51,5,154,146,75,i → e,0.34415584415584416
+C@lle,i,æ,22,17,5,"eskadrille, grillering, trillebør, rille, kvadrille, krillerhoste, trillebånd, grille, krille, grillere, drille, trille",0,0,0,154,146,75,i → æ,0.14285714285714285
+C@lle,iː,e,1,1,1,stilleje,1,1,1,1,1,1,iː → e,1.0
+C@lle,æ,i,1,1,1,drillevorn,0,0,0,27,26,1,æ → i,0.037037037037037035
+C@lli,i,e,15,15,4,"milling, millinge, tvillingesøster, bevilling, hilligsøe, tvilling, billig, offervillig, alkoholbevilling, tvillingebror, billiggørelse, hvilling",15,15,4,74,73,19,i → e,0.20270270270270271
+C@lli,i,ḭː,2,2,2,"samarbejdsvillig, cecillie",0,0,0,74,73,19,i → ḭː,0.02702702702702703
+C@lli,i,æ,2,2,2,"trilling, trillingsgaard",0,0,0,74,73,19,i → æ,0.02702702702702703
+C@lli,ḭː,i,1,1,1,civilliste,0,0,0,1,1,1,ḭː → i,1.0
+C@lly,iː,i,1,1,1,billygte,1,1,1,1,1,1,iː → i,1.0
+C@llø,iː,e,1,1,1,stilløs,1,1,1,2,2,2,iː → e,0.5
+C@llø,iː,i,1,1,1,billøs,0,0,0,2,2,2,iː → i,0.5
+C@llø,ḭː,i,1,1,1,profilløs,0,0,0,1,1,1,ḭː → i,1.0
+C@lni,i,æ,2,2,1,"drilning, grilning",0,0,0,2,2,2,i → æ,1.0
+C@lre,i,æ,1,1,1,krilre,0,0,0,2,2,1,i → æ,0.5
+C@lre,iː,e,1,1,1,stilretning,1,1,1,1,1,1,iː → e,1.0
+C@lse,i,e,4,4,1,"hilse, hilset, hilsepligt, hilsen",4,4,1,4,4,4,i → e,1.0
+C@lse,ḭː,e,1,1,1,vilsen,0,0,0,1,1,1,ḭː → e,1.0
+C@lsk,i,e,1,1,1,filskov,1,1,1,1,1,1,i → e,1.0
+C@lsk,iː,e,2,2,1,"stilskifte, stilskrivning",2,2,1,3,3,3,iː → e,0.6666666666666666
+C@lsk,iː,ḭː,1,1,1,stilskift,0,0,0,3,3,3,iː → ḭː,0.3333333333333333
+C@lsk,ḭː,æ,1,1,1,febrilsk,0,0,0,5,5,1,ḭː → æ,0.2
+C@lst,i,e,4,4,3,"vilstrup, tilst, hvilsted, eskilstrup",4,4,3,8,8,4,i → e,0.5
+C@lst,ḭː,i,1,1,1,civilstand,0,0,0,1,1,1,ḭː → i,1.0
+C@lsv,ḭː,æ,1,1,1,aprilsvejr,0,0,0,2,2,1,ḭː → æ,0.5
+C@lt,e,i,2,2,1,"skilt, fraskilt",2,2,1,4,4,2,e → i,0.5
+C@lt,i,e,2,2,2,"milt, pilt",2,2,2,9,6,2,i → e,0.2222222222222222
+C@lte,iː,e,1,1,1,biltelefon,0,0,0,1,1,1,iː → e,1.0
+C@lte,ḭː,i,2,2,2,"mobiltelefoni, mobiltelefon",2,2,2,2,2,2,ḭː → i,1.0
+C@lva,i,e,1,1,1,silva,1,1,1,2,2,2,i → e,0.5
+C@lva,i,ḭː,1,1,1,transsilvanien,0,0,0,2,2,2,i → ḭː,0.5
+C@lva,ḭː,e,1,1,1,tekstilvare,1,1,1,1,1,1,ḭː → e,1.0
+C@m,e,i,1,1,1,jim,0,0,0,5,5,5,e → i,0.2
+C@m,e,ḭː,4,4,2,"bimmelim, plim, sim, ibrahim",4,4,2,5,5,5,e → ḭː,0.8
+C@m,i,ḭː,5,4,2,"joakim, tim, joachim, denim",5,4,2,7,6,6,i → ḭː,0.7142857142857143
+C@m,i,æ,1,1,1,krim,0,0,0,7,6,6,i → æ,0.14285714285714285
+C@m,æ,ḭː,3,3,2,"tudegrim, pilgrim, grim",3,3,2,3,3,3,æ → ḭː,1.0
+C@m,ɪ,ḭː,1,1,1,kelim,1,1,1,1,1,1,ɪ → ḭː,1.0
+C@ma,i,iː,2,2,2,"septuagesima, seksagesima",2,2,2,3,3,2,i → iː,0.6666666666666666
+C@ma,ɪ,iː,1,1,1,anima,1,1,1,1,1,1,ɪ → iː,1.0
+C@mal,ɪ,i,1,1,1,animalsk,1,1,1,1,1,1,ɪ → i,1.0
+C@me,aɪ,iː,2,2,2,"time, lime",2,2,2,2,2,2,aɪ → iː,1.0
+C@me,i,iː,2,2,2,"centime, privatissime",2,2,2,2,2,2,i → iː,1.0
+C@me,ḭː,iː,2,2,2,"afrime, besvime",2,2,2,2,2,2,ḭː → iː,1.0
+C@mel,i,ḭː,2,2,1,"hvorimellem, indimellem",0,0,0,4,4,2,i → ḭː,0.5
+C@mer,aɪ,iː,1,1,1,timer,0,0,0,1,1,1,aɪ → iː,1.0
+C@mil,ḭː,i,5,3,2,"simili, similismykke, faksimile",5,3,2,5,3,5,ḭː → i,1.0
+C@min,aɪ,i,1,1,1,timing,1,1,1,1,1,1,aɪ → i,1.0
+C@mis,ḭː,i,2,2,2,"pantomimisk, mimisk",2,2,2,3,3,2,ḭː → i,0.6666666666666666
+C@mis,ɪ,i,1,1,1,animisme,1,1,1,1,1,1,ɪ → i,1.0
+C@mme,i,æ,2,2,2,"skægtrimmer, veltrimmet",0,0,0,4,4,2,i → æ,0.5
+C@mul,ḭː,i,1,1,1,primula,1,1,1,2,2,2,ḭː → i,0.5
+C@mul,ḭː,iː,1,1,1,stimulus,0,0,0,2,2,2,ḭː → iː,0.5
+C@mær,iː,i,1,1,1,primærfarve,1,1,1,3,3,1,iː → i,0.3333333333333333
+C@n,e,iː,1,1,1,skin,0,0,0,31,29,26,e → iː,0.03225806451612903
+C@n,e,ḭː,25,23,5,"robin, irmelin, melvin, odin, ervin, ballin, elin, taskin, nankin, checkin, genskin, ælflin",25,23,5,31,29,26,e → ḭː,0.8064516129032258
+C@n,i,ḭː,32,32,5,"martin, calvin, darwin, benin, stødtrin, bruttomargin, optrin, alderstrin, løntrin, studietrin, mujahedin, margin",32,32,5,33,33,32,i → ḭː,0.9696969696969697
+C@n,ɛ,e,1,1,1,svømmebassin,0,0,0,13,10,7,ɛ → e,0.07692307692307693
+C@n,ɛ,ḭː,6,5,3,"satin, bulletin, velin, bassin, gratin",6,5,3,13,10,7,ɛ → ḭː,0.46153846153846156
+C@n,ɪ,ḭː,3,3,2,"karin, yasmin, dublin",3,3,2,4,4,4,ɪ → ḭː,0.75
+C@n,ɪ,æ,1,1,1,chagrin,0,0,0,4,4,4,ɪ → æ,0.25
+C@na,i,iː,12,12,5,"christina, pagina, bethina, stina, janina, nina, patina, cristina, stamina, betina, bettina, kristina",12,12,5,13,13,12,i → iː,0.9230769230769231
+C@nan,e,i,1,1,1,skinangreb,1,1,1,1,1,1,e → i,1.0
+C@nav,ḭː,i,1,1,1,kaninavler,1,1,1,2,2,2,ḭː → i,0.5
+C@nav,ḭː,iː,1,1,1,kaninavl,0,0,0,2,2,2,ḭː → iː,0.5
+C@nd,i,e,1,1,1,mygind,1,1,1,1,1,1,i → e,1.0
+C@nde,i,æ,2,2,2,"trindele, trindeling",0,0,0,2,2,2,i → æ,1.0
+C@nde,iː,e,2,2,2,"findeling, findele",2,2,2,2,2,2,iː → e,1.0
+C@nde,silent,e,2,2,2,"ærindekørsel, byærinde",2,2,2,10,9,3,silent → e,0.2
+C@nde,silent,æ,1,1,1,ærinde,0,0,0,10,9,3,silent → æ,0.1
+C@nde,æ,e,2,2,1,"tamarinde, rinde",2,2,1,10,10,2,æ → e,0.2
+C@ndl,ɪ,æ,1,1,1,errindlev,0,0,0,1,1,1,ɪ → æ,1.0
+C@ndr,i,e,3,3,2,"palindrom, vindruekerne, vindrueklase",3,3,2,4,4,3,i → e,0.75
+C@ndr,iː,e,2,2,2,"vindrossel, maskindrevet",2,2,2,3,3,2,iː → e,0.6666666666666666
+C@ndr,ḭː,e,3,3,2,"morfindrop, benzindrevet, benzindreven",3,3,2,3,3,3,ḭː → e,1.0
+C@ndr,æ,e,2,2,2,"erindringsforskydning, generindre",2,2,2,5,5,2,æ → e,0.4
+C@ndt,silent,e,1,1,1,tusindtallig,1,1,1,2,2,1,silent → e,0.5
+C@ne,aɪ,iː,2,2,2,"shine, line",2,2,2,2,2,2,aɪ → iː,1.0
+C@ne,i,iː,1,1,1,nadine,1,1,1,1,1,1,i → iː,1.0
+C@ne,ḭː,iː,12,12,5,"petrine, kathrine, cathrine, christine, anne-katrine, sejpine, kristine, kirstine, serpentine, anne kathrine, katrine, catrine",12,12,5,17,17,12,ḭː → iː,0.7058823529411765
+C@nea,iː,ḭː,1,1,1,rutinearbejde,0,0,0,2,2,1,iː → ḭː,0.5
+C@nea,ḭː,iː,1,1,1,alinea,0,0,0,1,1,1,ḭː → iː,1.0
+C@neb,ḭː,iː,1,1,1,katrineblomme,1,1,1,1,1,1,ḭː → iː,1.0
+C@nen,ḭː,aɪ,1,1,1,rhinen,0,0,0,1,1,1,ḭː → aɪ,1.0
+C@ner,aɪ,iː,1,1,1,liner,0,0,0,2,2,2,aɪ → iː,0.5
+C@ner,aɪ,ḭː,1,1,1,inliner,0,0,0,2,2,2,aɪ → ḭː,0.5
+C@ner,iː,ḭː,1,1,1,mariner,0,0,0,3,3,1,iː → ḭː,0.3333333333333333
+C@ner,ḭː,i,7,7,2,"appenninerne, biomediciner, paramediciner, kretiner, zeppeliner, jakobiner, montenegriner",7,7,2,33,33,11,ḭː → i,0.21212121212121213
+C@ner,ḭː,iː,4,4,2,"dalmatiner, overrabbiner, burkiner, levantiner",0,0,0,33,33,11,ḭː → iː,0.12121212121212122
+C@nes,i,iː,10,10,3,"minestrone, kinesisk, kineser, kineseri, kinesiologi, kinese, sanmarineser, sanmarinesisk, finesse, indokinesisk",10,10,3,11,11,10,i → iː,0.9090909090909091
+C@nfo,ḭː,e,1,1,1,nikotinforgiftning,1,1,1,1,1,1,ḭː → e,1.0
+C@ng,e,æ,1,1,1,king,0,0,0,55,52,20,e → æ,0.01818181818181818
+C@ng,e,ɪ,19,18,5,"peking, folketing, lagting, knaphulssting, viking, pingeling, hulsting, uting, hårnålesving, småting, risting, jomsviking",19,18,5,55,52,20,e → ɪ,0.34545454545454546
+C@ng,i,ɪ,1,1,1,entring,1,1,1,1,1,1,i → ɪ,1.0
+C@ng,æ,ɪ,16,16,5,"bidering, heksering, alliancering, forlovelsesring, solitærring, gardinring, diamantring, boksering, motorring, servietring, badering, ørering",16,16,5,73,69,16,æ → ɪ,0.2191780821917808
+C@ng,ɛ,ɪ,2,1,1,nanking,2,1,1,2,1,2,ɛ → ɪ,1.0
+C@ngb,e,ɪ,2,2,1,"vordingborg, vordingborgenser",2,2,1,8,8,2,e → ɪ,0.25
+C@ngb,ɪ,e,2,2,2,"bowlingbane, messingblæser",2,2,2,5,5,2,ɪ → e,0.4
+C@nge,iː,e,1,1,1,vingelé,1,1,1,2,2,1,iː → e,0.5
+C@nge,ɪ,e,30,30,5,"gislinge, grevinge, tvillingesøster, ringkøbingenser, oldingeagtig, førstningen, klippinge, heddinge, muslingeskal, herningenser, tvillingebror, koldingenser",30,30,5,54,54,33,ɪ → e,0.5555555555555556
+C@nge,ɪ,æ,3,3,2,"astringere, hjørringenser, kæltringeagtig",0,0,0,54,54,33,ɪ → æ,0.05555555555555555
+C@ngl,iː,e,1,1,1,vinglas,1,1,1,1,1,1,iː → e,1.0
+C@ngr,i,e,1,1,1,singrøn,1,1,1,1,1,1,i → e,1.0
+C@ngr,ɪ,e,1,1,1,hyssingreb,1,1,1,1,1,1,ɪ → e,1.0
+C@ngs,e,ɪ,3,3,2,"trillingsgaard, ellingsgaard, folketingssamling",3,3,2,21,21,3,e → ɪ,0.14285714285714285
+C@ngv,æ,ɪ,1,1,1,motorringvej,0,0,0,5,5,1,æ → ɪ,0.2
+C@ngv,ɪ,e,3,3,3,"distingvere, campingvogn, distingveret",3,3,3,4,4,3,ɪ → e,0.75
+C@ni,i,iː,2,2,2,"mini, nini",2,2,2,4,4,2,i → iː,0.5
+C@nim,ḭː,iː,1,1,1,minimum,0,0,0,2,2,1,ḭː → iː,0.5
+C@nke,iː,e,1,1,1,vinkender,1,1,1,1,1,1,iː → e,1.0
+C@nkl,iː,e,1,1,1,maskinklippe,1,1,1,1,1,1,iː → e,1.0
+C@nne,i,e,2,2,2,"linnea, stinne",2,2,2,2,2,2,i → e,1.0
+C@nni,e,ḭː,1,1,1,svinninge,0,0,0,2,2,1,e → ḭː,0.5
+C@nni,i,e,3,3,2,"winni, vinnie, vinni",3,3,2,4,4,4,i → e,0.75
+C@nni,i,iː,1,1,1,winnie,0,0,0,4,4,4,i → iː,0.25
+C@nni,ḭː,e,1,1,1,tinnitus,1,1,1,1,1,1,ḭː → e,1.0
+C@no,i,iː,4,1,1,domino,4,1,1,4,1,4,i → iː,1.0
+C@nol,ḭː,i,2,2,1,"paraffinolie, terpentinolie",2,2,1,2,2,2,ḭː → i,1.0
+C@ns,i,ḭː,1,1,1,martins,0,0,0,1,1,1,i → ḭː,1.0
+C@nse,i,e,1,1,1,martinsen,1,1,1,1,1,1,i → e,1.0
+C@nse,ḭː,e,3,3,2,"pinsel, levinsen, benjaminsen",3,3,2,4,4,4,ḭː → e,0.75
+C@nse,ḭː,æ,1,1,1,severinsen,0,0,0,4,4,4,ḭː → æ,0.25
+C@nsk,e,ḭː,4,3,2,"finsk, finskbrød, minsk",4,3,2,7,6,4,e → ḭː,0.5714285714285714
+C@nsk,iː,e,2,2,1,"finskytte, finskåret",0,0,0,7,7,4,iː → e,0.2857142857142857
+C@nsk,iː,ḭː,2,2,2,"maskinskriver, finskåren",2,2,2,7,7,4,iː → ḭː,0.2857142857142857
+C@nsp,iː,e,1,1,1,finsprit,1,1,1,1,1,1,iː → e,1.0
+C@nst,iː,e,4,4,3,"vinsten, vinstok, vinstue, maskinstation",4,4,3,4,4,4,iː → e,1.0
+C@nst,ḭː,e,1,1,1,gardinstang,1,1,1,4,4,1,ḭː → e,0.25
+C@nt,ḭː,e,1,1,1,forpint,1,1,1,2,2,2,ḭː → e,0.5
+C@nt,ḭː,æ,1,1,1,forgrint,0,0,0,2,2,2,ḭː → æ,0.5
+C@nte,iː,e,1,1,1,maskintekniker,1,1,1,1,1,1,iː → e,1.0
+C@nus,i,ḭː,1,1,1,terminus,0,0,0,4,4,1,i → ḭː,0.25
+C@o,palatal_marker,j,3,1,1,adagio,3,1,1,7,5,3,palatal_marker → j,0.42857142857142855
+C@ode,i,j,1,1,1,lysdiode,1,1,1,2,2,1,i → j,0.5
+C@ogr,j,ɪ,1,1,1,historiografisk,0,0,0,10,10,1,j → ɪ,0.1
+C@olo,i,j,1,1,1,epidemiologi,0,0,0,6,6,1,i → j,0.16666666666666666
+C@olo,ɪ,j,3,3,3,"bakteriolog, bakteriologisk, bakteriologi",0,0,0,3,3,3,ɪ → j,1.0
+C@on,i,j,10,10,4,"industrispion, centurion, fremmedlegion, grænseregion, region, spion, skorpion, dørspion, religion, legion",0,0,0,11,11,10,i → j,0.9090909090909091
+C@on,j,palatal_marker,8,8,3,"magtbastion, brintion, kongestion, selvsuggestion, massesuggestion, mediation, bastion, kation",8,8,3,29,29,8,j → palatal_marker,0.27586206896551724
+C@ona,i,j,4,4,3,"spionage, fiona, kontraspionage, industrispionage",0,0,0,4,4,4,i → j,1.0
+C@one,i,j,2,2,2,"udspionering, udspionere",0,0,0,5,5,2,i → j,0.4
+C@one,j,palatal_marker,1,1,1,kongestioneret,1,1,1,3,3,1,j → palatal_marker,0.3333333333333333
+C@one,ɪ,j,4,4,3,"marionet, marionetdukke, marionetregering, marionetteater",0,0,0,4,4,4,ɪ → j,1.0
+C@oni,i,palatal_marker,2,2,2,"zionistisk, zionist",2,2,2,4,4,2,i → palatal_marker,0.5
+C@ons,i,j,9,9,4,"spionsatellit, regionsråd, religionsfrihed, religionskrig, religionsstifter, spionsigtet, religionsforsker, regionsplan, regionsplanlægning",0,0,0,9,9,9,i → j,1.0
+C@ote,iː,i,2,2,2,"bioteknologisk, bioterrorisme",2,2,2,6,6,2,iː → i,0.3333333333333333
+C@oti,i,j,1,1,1,idiotisk,1,1,1,3,3,1,i → j,0.3333333333333333
+C@p,e,i,1,1,1,grip,1,1,1,15,11,2,e → i,0.06666666666666667
+C@p,e,ḭː,1,1,1,vip,0,0,0,15,11,2,e → ḭː,0.06666666666666667
+C@p,i,e,8,4,1,"pip, tip, fillip, næsetip",8,4,1,16,12,10,i → e,0.5
+C@p,i,ḭː,1,1,1,strip,0,0,0,16,12,10,i → ḭː,0.0625
+C@p,i,æ,1,1,1,prip,0,0,0,16,12,10,i → æ,0.0625
+C@pli,e,i,1,1,1,tønderknipling,1,1,1,2,2,1,e → i,0.5
+C@pni,i,e,2,2,2,"tipning, sjipning",2,2,2,3,3,2,i → e,0.6666666666666666
+C@ppe,i,e,20,19,5,"skipper, lippert, sjippe, tippelad, sætteskipper, undertippe, bipper, pippe, skippe, kystskipper, xanthippe, dippedut",20,19,5,32,31,24,i → e,0.625
+C@ppe,i,æ,4,4,3,"rippe, strippe, trippevals, stripper",0,0,0,32,31,24,i → æ,0.125
+C@ps,i,e,3,3,3,"chips, sypigetips, tips",3,3,3,4,4,3,i → e,0.75
+C@ps,ɪ,i,1,1,1,turnips,0,0,0,1,1,1,ɪ → i,1.0
+C@pse,i,e,4,4,3,"eklipse, superellipse, ellipse, filipsen",4,4,3,6,6,4,i → e,0.6666666666666666
+C@re,ḭː,i,1,1,1,aflire,0,0,0,2,2,2,ḭː → i,0.5
+C@re,ḭː,iː,1,1,1,forsire,1,1,1,2,2,2,ḭː → iː,0.5
+C@rek,iː,i,1,1,1,empirekjole,1,1,1,4,4,1,iː → i,0.25
+C@rre,ḭː,i,3,3,3,"nedstirre, forvirre, nidstirre",0,0,0,3,3,3,ḭː → i,1.0
+C@rte,œː,i,1,1,1,flirte,1,1,1,1,1,1,œː → i,1.0
+C@s,e,i,1,1,1,nis,0,0,0,6,3,5,e → i,0.16666666666666666
+C@s,e,ḭː,4,1,1,hvis,4,1,1,6,3,5,e → ḭː,0.6666666666666666
+C@s,i,ḭː,89,85,5,"boris, propolis, sepsis, amanuensis, dualis, hybris, ibis, psoriasis, adonis, arsis, glacis, klematis",89,85,5,124,120,89,i → ḭː,0.717741935483871
+C@s,æ,ḭː,1,1,1,vris,1,1,1,1,1,1,æ → ḭː,1.0
+C@s,ɪ,i,2,2,2,"bronkitis, vildnis",0,0,0,6,6,6,ɪ → i,0.3333333333333333
+C@s,ɪ,ḭː,4,4,3,"gratis, elefantiasis, appendicitis, funkis",4,4,3,6,6,6,ɪ → ḭː,0.6666666666666666
+C@se,i,iː,4,4,3,"radise, grise, kinaradise, tilgrise",4,4,3,6,6,6,i → iː,0.6666666666666666
+C@se,i,ḭː,2,2,2,"forbise, muffedise",0,0,0,6,6,6,i → ḭː,0.3333333333333333
+C@se,ḭː,iː,8,8,4,"overise, forlise, bespise, lovprise, afise, overspise, afspise, forspise",8,8,4,29,29,8,ḭː → iː,0.27586206896551724
+C@sen,ḭː,iː,1,1,1,stisen,0,0,0,5,5,1,ḭː → iː,0.2
+C@ser,iː,i,1,1,1,ceriserød,1,1,1,11,10,6,iː → i,0.09090909090909091
+C@ser,iː,ḭː,5,5,2,"vejviser, timeviser, minutviser, rundviser, nummerviser",0,0,0,11,10,6,iː → ḭː,0.45454545454545453
+C@ser,ḭː,i,7,7,3,"friser, kirgiser, pariser, pariserrose, portugiser, marskandiser, pariserhjul",7,7,3,13,13,7,ḭː → i,0.5384615384615384
+C@ser,ɪ,i,2,2,2,"solidarisering, solidarisere",2,2,2,2,2,2,ɪ → i,1.0
+C@ses,i,iː,3,3,2,"grisesylte, grisesti, griseso",3,3,2,3,3,3,i → iː,1.0
+C@set,i,iː,1,1,1,griset,1,1,1,1,1,1,i → iː,1.0
+C@sin,aɪ,i,1,1,1,franchising,1,1,1,1,1,1,aɪ → i,1.0
+C@sin,iː,i,1,1,1,skærising,1,1,1,1,1,1,iː → i,1.0
+C@sk,e,ɪ,13,13,5,"bardisk, køledisk, tørfisk, hvalfisk, skyttefisk, vragfisk, piratfisk, flyvefisk, konsumfisk, harddisk, industrifisk, frysedisk",13,13,5,46,46,13,e → ɪ,0.2826086956521739
+C@sk,i,e,2,1,1,pisk,0,0,0,64,63,63,i → e,0.03125
+C@sk,i,æ,3,3,2,"grisk, pengegrisk, irisk",0,0,0,64,63,63,i → æ,0.046875
+C@sk,i,ɪ,58,58,5,"odalisk, elektrisk, episk, romantisk, didaktisk, slisk, geriatrisk, tornirisk, antarktisk, nationalromantisk, tamarisk, basilisk",58,58,5,64,63,63,i → ɪ,0.90625
+C@sk,ḭː,ɪ,2,2,2,"partisk, upartisk",2,2,2,2,2,2,ḭː → ɪ,1.0
+C@sk,æ,ɪ,1,1,1,postfrisk,1,1,1,7,6,1,æ → ɪ,0.14285714285714285
+C@ske,i,e,17,17,4,"piske, piskeris, sammenpisket, smiske, konfiskere, piskesnert, piskefløde, piskesmæld, indpiske, oppiske, slavepisker, miskendelse",17,17,4,23,23,18,i → e,0.7391304347826086
+C@ske,i,ɪ,1,1,1,hjulpisker,0,0,0,23,23,18,i → ɪ,0.043478260869565216
+C@sla,ḭː,i,1,1,1,frisland,1,1,1,1,1,1,ḭː → i,1.0
+C@sli,ḭː,e,1,1,1,bevislighed,0,0,0,3,3,1,ḭː → e,0.3333333333333333
+C@sma,ḭː,i,1,1,1,bevismateriale,1,1,1,1,1,1,ḭː → i,1.0
+C@sne,e,ḭː,1,1,1,visnesyge,0,0,0,2,2,1,e → ḭː,0.5
+C@sne,i,æ,1,1,1,prisneutral,0,0,0,5,5,1,i → æ,0.2
+C@sni,e,iː,1,1,1,pisning,0,0,0,2,2,1,e → iː,0.5
+C@sni,i,ḭː,2,2,2,"tilgrisning, gisning",2,2,2,3,3,2,i → ḭː,0.6666666666666666
+C@sni,iː,ḭː,3,3,3,"fællesspisning, trøstespisning, visning",3,3,3,4,4,3,iː → ḭː,0.75
+C@sse,e,i,13,13,5,"visselig, hønisse, vatnisset, julenisse, havenisse, kravlenisse, nisse, pisse, nissehue, nissemand, pissesur, vatnisse",13,13,5,21,20,14,e → i,0.6190476190476191
+C@sse,e,ḭː,1,1,1,forvisse,0,0,0,21,20,14,e → ḭː,0.047619047619047616
+C@sso,e,i,1,1,1,pissoir,1,1,1,1,1,1,e → i,1.0
+C@st,e,i,7,7,4,"whist, twist, præmiewhist, qwist, javist, krigslist, kvindelist",7,7,4,29,26,7,e → i,0.2413793103448276
+C@st,ḭː,e,3,3,2,"sammenspist, ubevist, indspist",0,0,0,3,3,3,ḭː → e,1.0
+C@st,æ,i,2,1,1,kommunikationsbrist,2,1,1,21,16,2,æ → i,0.09523809523809523
+C@sta,ɪ,i,1,1,1,usbekistan,1,1,1,1,1,1,ɪ → i,1.0
+C@ste,e,i,8,8,4,"fejeliste, partiliste, materialeliste, litteraturliste, friliste, lokalliste, umistelig, positivliste",8,8,4,65,62,8,e → i,0.12307692307692308
+C@ste,iː,e,4,3,2,"kisteklæder, hellekiste, skibskiste",0,0,0,16,15,14,iː → e,0.25
+C@ste,iː,i,10,10,4,"kiste, kramkiste, slamkiste, ligkistemagasin, skatkiste, hjernekiste, dårekiste, dragkiste, kistebund, skattekiste",10,10,4,16,15,14,iː → i,0.625
+C@ste,ɪ,i,1,1,1,gummistempel,1,1,1,1,1,1,ɪ → i,1.0
+C@sti,e,i,1,1,1,listig,1,1,1,1,1,1,e → i,1.0
+C@sti,æ,i,1,1,1,kristi himmelfart,1,1,1,26,26,1,æ → i,0.038461538461538464
+C@stn,e,i,1,1,1,vistnok,0,0,0,4,4,1,e → i,0.25
+C@sto,æ,i,1,1,1,kristologisk,1,1,1,2,2,1,æ → i,0.5
+C@str,ɪ,i,1,1,1,spaghettistrop,1,1,1,1,1,1,ɪ → i,1.0
+C@t,e,i,4,3,3,"shit, bananasplit, split",4,3,3,4,3,4,e → i,1.0
+C@ta,iː,i,1,1,1,vita,1,1,1,2,1,1,iː → i,0.5
+C@te,aɪ,i,3,2,1,"fortnite, website",0,0,0,4,3,4,aɪ → i,0.75
+C@te,aɪ,iː,1,1,1,white,1,1,1,4,3,4,aɪ → iː,0.25
+C@te,i,iː,1,1,1,brite,0,0,0,3,3,1,i → iː,0.3333333333333333
+C@te,iː,i,1,1,1,magtelite,0,0,0,2,2,1,iː → i,0.5
+C@ter,ɪ,i,2,2,2,"monitere, monitering",2,2,2,2,2,2,ɪ → i,1.0
+C@tet,iː,i,1,1,1,elitetropper,1,1,1,1,1,1,iː → i,1.0
+C@tet,ɪ,i,1,1,1,anciennitet,1,1,1,1,1,1,ɪ → i,1.0
+C@tse,e,i,1,1,1,splitsekund,1,1,1,1,1,1,e → i,1.0
+C@tte,e,i,12,11,4,"nitten, bitterste, nittener, nittende, nittenårs, pernittengryn, besmittelse, nittentiden, bitter, pernitten, bitterlig",12,11,4,37,35,12,e → i,0.32432432432432434
+C@tum,ɪ,i,2,1,1,præteritum,2,1,1,2,1,2,ɪ → i,1.0
+C@tus,iː,i,1,1,1,ritus,1,1,1,1,1,1,iː → i,1.0
+C@tus,ɪ,i,1,1,1,emeritus,1,1,1,1,1,1,ɪ → i,1.0
+C@um,iː,j,2,2,2,"wium, vium",2,2,2,2,2,2,iː → j,1.0
+C@um,ɪ,i,1,1,1,kollokvium,0,0,0,12,12,12,ɪ → i,0.08333333333333333
+C@um,ɪ,j,11,11,4,"hafnium, omnium, natrium, cadmium, kadmium, osmium, atrium, plutonium, yttrium, proprium, kambrium",11,11,4,12,12,12,ɪ → j,0.9166666666666666
+C@us,palatal_marker,j,1,1,1,mauritius,1,1,1,6,6,1,palatal_marker → j,0.16666666666666666
+C@ve,aɪ,iː,3,2,1,"jive, drive",0,0,0,4,3,3,aɪ → iː,0.75
+C@ve,iː,aɪ,2,2,2,"hive, live",0,0,0,30,24,2,iː → aɪ,0.06666666666666667
+C@ve,silent,iː,1,1,1,tredive,0,0,0,1,1,1,silent → iː,1.0
+C@vel,iː,i,3,3,2,"cirkulæreskrivelse, agterskrivelse, risstivelse",3,3,2,11,11,3,iː → i,0.2727272727272727
+C@ven,i,iː,11,11,2,"olivenolie, olivengrøn, oliventræ, sindsoprivende, vanddrivende, opgivende, toneangivende, oliven, begivenhed, henrivende, velskrivende",11,11,2,14,14,11,i → iː,0.7857142857142857
+C@ven,iː,i,2,2,2,"butiksdrivende, naturgiven",2,2,2,22,22,2,iː → i,0.09090909090909091
+C@ver,iː,i,8,8,4,"historieskriver, lovgiver, familierådgiver, angiver, kodriver, kortgiver, skriveredskab, investeringsrådgiver",8,8,4,37,37,8,iː → i,0.21621621621621623
+C@ver,palatal_marker,silent,1,1,1,trediver,0,0,0,1,1,1,palatal_marker → silent,1.0
+C@ves,aɪ,iː,1,1,1,liveshow,1,1,1,1,1,1,aɪ → iː,1.0
+C@ves,i,iː,2,2,2,"stortrives, mistrives",2,2,2,2,2,2,i → iː,1.0
+C@via,ḭː,i,2,2,2,"livia, olivia",2,2,2,2,2,2,ḭː → i,1.0
+C@vis,ḭː,i,1,1,1,konvulsivisk,1,1,1,1,1,1,ḭː → i,1.0
+C@vit,ḭː,i,1,1,1,festivitas,1,1,1,1,1,1,ḭː → i,1.0
+C@x,æ,i,1,1,1,rix,1,1,1,2,2,1,æ → i,0.5
+C@x,ɪ,e,1,1,1,bendix,0,0,0,1,1,1,ɪ → e,1.0
+C@ør,i,j,3,3,2,"eksteriør, interiør, inferiør",3,3,2,3,3,3,i → j,1.0
+C@øs,i,j,10,10,2,"kariøs, kontagiøs, kuriøs, mysteriøs, nyreligiøs, dubiøs, religiøs, cariøs, irreligiøs, tværreligiøs",0,0,0,10,10,10,i → j,1.0
+C@øs,ɪ,j,1,1,1,gloriøs,0,0,0,1,1,1,ɪ → j,1.0
+V@,i,ḭː,2,2,1,"loui, bangui",0,0,0,3,3,3,i → ḭː,0.6666666666666666
+V@,i,̰ɪ,1,1,1,acai,1,1,1,3,3,3,i → ̰ɪ,0.3333333333333333
+V@,ɪ,ḭː,5,5,2,"bonsai, aber dabei, hanoi, hawaii, karavanserai",0,0,0,6,6,6,ɪ → ḭː,0.8333333333333334
+V@,ɪ,̰ɪ,1,1,1,brunei,1,1,1,6,6,6,ɪ → ̰ɪ,0.16666666666666666
+V@d,iː,i,1,1,1,eid,1,1,1,1,1,1,iː → i,1.0
+V@d,ɛ̰ː,i,1,1,1,plaid,1,1,1,1,1,1,ɛ̰ː → i,1.0
+V@d,ɪ,i,2,1,1,raid,2,1,1,3,2,3,ɪ → i,0.6666666666666666
+V@d,ɪ,̰ɪ,1,1,1,apartheid,0,0,0,3,2,3,ɪ → ̰ɪ,0.3333333333333333
+V@de,ɪ,̰ɪ,1,1,1,heide,0,0,0,1,1,1,ɪ → ̰ɪ,1.0
+V@lle,ɪ,u,1,1,1,ratatouille,1,1,1,1,1,1,ɪ → u,1.0
+V@n,aɪ,ɛ,1,1,1,kierstein,0,0,0,1,1,1,aɪ → ɛ,1.0
+V@n,e,ḭː,2,2,2,"yin, voksmannequin",2,2,2,3,3,3,e → ḭː,0.6666666666666666
+V@n,e,ɛ,1,1,1,mannequin,0,0,0,3,3,3,e → ɛ,0.3333333333333333
+V@n,ɛ,ḭː,1,1,1,maroquin,1,1,1,2,2,1,ɛ → ḭː,0.5
+V@n,ɪ,aɪ,1,1,1,kirstein,0,0,0,7,7,7,ɪ → aɪ,0.14285714285714285
+V@n,ɪ,e,2,2,2,"goldshtein, holstein",0,0,0,7,7,7,ɪ → e,0.2857142857142857
+V@n,ɪ,ḭː,1,1,1,bahrain,1,1,1,7,7,7,ɪ → ḭː,0.14285714285714285
+V@n,ɪ,ɛ,1,1,1,brain,0,0,0,7,7,7,ɪ → ɛ,0.14285714285714285
+V@n,ɪ,̰ɪ,2,2,1,"stein, hussain",0,0,0,7,7,7,ɪ → ̰ɪ,0.2857142857142857
+V@n,̰ɪ,ɛ,1,1,1,kain,0,0,0,3,3,1,̰ɪ → ɛ,0.3333333333333333
+V@ner,ḭː,̰ɪ,1,1,1,ukrainer,1,1,1,1,1,1,ḭː → ̰ɪ,1.0
+V@ner,ɪ,i,1,1,1,containerisere,0,0,0,5,5,2,ɪ → i,0.2
+V@ner,ɪ,ɛː,1,1,1,containerbar,0,0,0,5,5,2,ɪ → ɛː,0.2
+V@nt,ɪ,ɛ,1,1,1,point,1,1,1,1,1,1,ɪ → ɛ,1.0
+V@s,a,ɛ,1,1,1,bourgeois,0,0,0,3,2,3,a → ɛ,0.3333333333333333
+V@s,a,ɪ,2,1,1,chamois,0,0,0,3,2,3,a → ɪ,0.6666666666666666
+V@s,i,ḭː,4,3,2,"tenuis, eis, croquis",4,3,2,4,3,4,i → ḭː,1.0
+V@s,ḭː,i,1,1,1,højriis,0,0,0,4,4,2,ḭː → i,0.25
+V@s,ḭː,̰ɪ,1,1,1,vaniljeis,1,1,1,4,4,2,ḭː → ̰ɪ,0.25
+V@s,ɛ,ḭː,1,1,1,beaujolais,0,0,0,1,1,1,ɛ → ḭː,1.0
+V@s,ɪ,ḭː,1,1,1,ais,1,1,1,1,1,1,ɪ → ḭː,1.0
+V@se,ɪ,̰ɪ,1,1,1,maise,0,0,0,1,1,1,ɪ → ̰ɪ,1.0
+V@ser,æ,aɪ,1,1,1,braisering,0,0,0,2,2,2,æ → aɪ,0.5
+V@ser,æ,ɛː,1,1,1,braisere,0,0,0,2,2,2,æ → ɛː,0.5
+V@ser,ɪ,̰ɪ,1,1,1,kaiser,0,0,0,1,1,1,ɪ → ̰ɪ,1.0
+V@sk,aɪ,ɪ,1,1,1,bruneisk,1,1,1,1,1,1,aɪ → ɪ,1.0
+V@st,e,i,4,4,3,"holmquist, aaquist, lindquist, quist",4,4,3,7,7,4,e → i,0.5714285714285714
+V@t,ɪ,̰ɪ,1,1,1,fahrenheit,0,0,0,1,1,1,ɪ → ̰ɪ,1.0

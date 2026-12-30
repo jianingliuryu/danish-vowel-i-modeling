@@ -1,0 +1,9 @@
+﻿dictionary_comparison_status,towards_dominant,n_rows,n_word_targets,n_words
+dictionary_supported_alternative,False,64,61,61
+dictionary_supported_alternative,True,62,62,62
+neither_gold_nor_prediction_supported,False,15,14,14
+neither_gold_nor_prediction_supported,True,5,5,5
+prediction_supported_gold_not_listed,False,34,34,34
+prediction_supported_gold_not_listed,True,18,18,18
+unsupported_prediction_gold_supported,False,314,311,309
+unsupported_prediction_gold_supported,True,118,116,116

@@ -1,0 +1,592 @@
+context,gold9,pred9,cnn_n,llm_n,both_same,to_major,words
+C@,[i],[ḭː],222,168,160,1.0,"Mali, juni, jemini, regi, basmati, makaroni, blini, Bianchi, Kiki, Tonni"
+C@sk,[i],[ɪ],58,64,58,1.0,"odalisk, elektrisk, episk, romantisk, didaktisk, slisk, geriatrisk, tornirisk, antarktisk, nationalromantisk"
+C@s,[i],[ḭː],94,65,50,1.0,"gis, adonis, glacis, ekslibris, kommis, domspraksis, Antarktis, krasis, Herdis, Elvis"
+C@ker,[ɪ],[i],39,42,33,1.0,"gnostiker, platoniker, idylliker, empiriker, metodiker, melankoliker, magiker, kliniker, komiker, maniker"
+C@n,[i],[ḭː],33,27,27,1.0,"tahin, Calvin, Darwin, Benin, stødtrin, bruttomargin, optrin, alderstrin, løntrin, studietrin"
+C@lle,[i],[e],53,69,24,1.0,"destilleri, oscillere, køllebille, destillering, Lillerød, bombarderbille, cedille, bille, billet, Hillerød"
+C@n,[e],[ḭː],25,25,22,1.0,"Melvin, Odin, Ervin, Ballin, Elin, Taskin, nankin, checkin, genskin, Ælflin"
+C@kke,[i],[e],30,23,21,1.0,"kvikke, smugkikke, posekikker, opkvikker, moderskikkelse, kikkertundersøgelse, beskikke, uskikket, stenpikker, tilskikkelse"
+C@g,[ḭː],[ɪ],20,100,20,1.0,"Stig, farverig, lærerig, væskerig, detaljerig, børnerig, kludetæppeforlig, udbytterig, talrig, traditionsrig"
+C@nge,[ɪ],[e],30,30,19,1.0,"Gislinge, Grevinge, ringkøbingenser, oldingeagtig, førstningen, herningenser, tvillingebror, grævlingegrav, sakskøbinger, skillinge"
+C@ng,[e],[ɪ],19,55,19,1.0,"Peking, folketing, lagting, knaphulssting, viking, pingeling, hulsting, uting, hårnålesving, småting"
+C@l,[e],[ḭː],24,29,16,1.0,"saltpastil, hidindtil, opadtil, dertil, hertil, nedadtil, oventil, ligetil, op til, fortil"
+C@ng,[æ],[ɪ],16,73,16,1.0,"bidering, heksering, alliancering, forlovelsesring, solitærring, gardinring, diamantring, boksering, motorring, servietring"
+C@de,[i],[iː],17,17,16,1.0,"skamride, indgnide, forvride, nedslide, skambide, underskride, tilride, ihjelbide, skævvride, pide"
+C@,[ɪ],[ḭː],15,14,14,1.0,"spaghetti, tyggegummi, ventilgummi, skumgummi, vingummi, rågummi, gummi, boblegummi"
+C@e,[i],[j],40,16,14,0.0,"Sandie, Antonie, Maggie, Cindie, Vickie, bogie, Nickie, birdie, Nellie, Emmelie"
+C@ske,[i],[e],17,18,14,1.0,"piske, sammenpisket, konfiskere, piskesnert, piskefløde, piskesmæld, indpiske, oppiske, miskendelse, sisken"
+C@tte,[e],[i],13,29,13,1.0,"nitten, bitterste, bittermælk, nittener, nittende, nittenårs, pernittengryn, besmittelse, nittentiden, bitter"
+C@l,[i],[ḭː],24,13,13,1.0,"pistil, Bodil, tormentil, Ejgil, papil, Torkil, mandril, postil, stencil, dril"
+C@ne,[ḭː],[iː],16,14,13,1.0,"Petrine, Kathrine, Christine, Anne-Katrine, sejpine, Kristine, Kirstine, serpentine, Katrine, udpine"
+C@sse,[e],[i],13,18,12,1.0,"hønisse, vatnisset, julenisse, havenisse, kravlenisse, nisse, pisse, nissehue, nissemand, pissesur"
+C@na,[i],[iː],13,11,11,1.0,"pagina, Stina, Janina, Nina, patina, Cristina, stamina, vagina, Betina, Bettina"
+C@ppe,[i],[e],20,18,11,1.0,"skipper, Skipper, tippelad, sætteskipper, undertippe, pippe, kystskipper, xanthippe, bippe, forhippelse"
+C@k,[e],[i],14,51,10,1.0,"jackstik, hik, nik, dik, klik, Mik, mukkebik, øjeblik, vatpik"
+C@sk,[e],[ɪ],13,37,9,1.0,"bardisk, køledisk, skyttefisk, vragfisk, piratfisk, flyvefisk, harddisk, frysedisk, suppevisk"
+C@ven,[i],[iː],22,9,8,0.5,"begivenhedsrig, unavngiven, olivenolie, olivengrøn, vanddrivende, overgiven, gudhengiven, velskrivende"
+C@ge,[ḭː],[iː],25,18,8,1.0,"hellige, fredhellige, beskadige, billige, forevige, undvige, begunstige, bemægtige"
+C@a,[iː],[j],10,13,7,1.0,"sharia, Tanzania, Malia, Zofia, Kia, sangria, Sofia"
+C@gt,[ɪ],[e],9,8,7,1.0,"sødeligt, gladeligt, følgeligt, klogeligt, unægteligt, retteligt, endeligt"
+C@gge,[i],[e],8,7,7,1.0,"kigge, posekigger, kigger, vindueskigger, Wiggers, pigget, Knigge"
+C@st,[e],[i],7,26,7,1.0,"whist, twist, præmiewhist, Qwist, javist, krigslist, kvindelist"
+C@ser,[ḭː],[i],7,12,7,1.0,"friser, kirgiser, pariser, pariserrose, portugiser, marskandiser, pariserhjul"
+C@n,other,[ḭː],6,13,6,1.0,"satin, bulletin, velin, bassin, gratin"
+C@l,[ḭː],[e],12,42,6,0.0,"dværgpil, livsstil, klunkestil, grædepil, poppelpil, kastepil"
+C@um,[ɪ],[j],11,7,6,1.0,"omnium, natrium, osmium, yttrium, proprium, kambrium"
+C@on,[j],[palatal_marker],8,26,6,1.0,"magtbastion, kongestion, selvsuggestion, massesuggestion, mediation, kation"
+C@ner,[ḭː],[i],7,23,6,1.0,"Appenninerne, biomediciner, paramediciner, kretiner, zeppeliner, montenegriner"
+C@den,[i],[iː],25,19,6,0.0,"totiden, socialvidenskab, retsvidenskabelig, uvidenskabelig, sommerresidens, modstridende"
+C@se,[ḭː],[iː],13,12,6,1.0,"forlise, lovprise, afise, småspise, nedise, afspise"
+C@der,[iː],[i],6,14,6,1.0,"alletiders, alle tiders, somme tider, sommetider, Hebriderne, medviderisk"
+C@dig,[iː],[i],7,6,5,1.0,"grundlovsstridig, smidig, fornuftsstridig, smidighed, usmidig"
+C@mil,[ḭː],[i],5,5,5,1.0,"simili, similismykke, faksimile"
+C@lli,[i],[e],22,14,5,1.0,"Millinge, offervillig, alkoholbevilling, tvillingebror, shilling"
+C@an,[ɪ],[j],9,5,5,1.0,"Vivian, klodrian, slendrian, Adrian, Paustian"
+C@ver,[i],[iː],5,11,5,0.0,"Oliver, beskriver, Sivertsen, drivert, udgiver"
+C@ver,[iː],[i],8,20,5,1.0,"historieskriver, angiver, kortgiver, skriveredskab, investeringsrådgiver"
+C@ste,[iː],[i],10,7,5,1.0,"kiste, hjernekiste, dårekiste, kistebund, skattekiste"
+C@ve,[i],[iː],52,4,4,0.0,"aflive, særskrive, belive, nedrive"
+C@t,[e],[i],4,4,4,1.0,"shit, bananasplit, split"
+C@ste,[e],[i],8,26,4,1.0,"fejeliste, materialeliste, friliste, umistelig"
+C@lle,[e],[i],17,53,4,0.0,"Pernille, billedjournalist, billedkort, billedlotteri"
+C@m,[i],[ḭː],6,5,4,1.0,"Joakim, Tim, denim"
+C@ghe,[i],[ɪ],4,6,4,1.0,"ulighed, stemmelighed, åndrighed, beskyttelseslighed"
+C@ngs,[e],[ɪ],4,19,4,1.0,"Hennings, Trillingsgaard, Ellingsgaard, folketingssamling"
+C@dde,[ḭː],[i],6,5,4,1.0,"hørevidde, livvidde, vidde, skudvidde"
+C@no,[i],[iː],4,4,4,1.0,"Domino, domino"
+C@ndr,[i],[e],4,4,4,1.0,"palindrom, vindrue, vindruekerne, vindrueklase"
+C@er,[ɪ],[j],4,4,4,1.0,"belgier, caribier, liberier, nubier"
+C@p,[i],[e],11,10,4,0.75,"tip, pip, chip"
+C@se,[i],[iː],4,5,4,1.0,"radise, grise, kinaradise, tilgrise"
+C@ft,[e],[i],5,4,4,0.0,"stift, limstift, vift, slagstift"
+C@m,[e],[ḭː],4,5,4,1.0,"bimmelim, plim, sim, Ibrahim"
+C@g,[i],[ɪ],4,10,4,1.0,"Venedig, pfennig, indkig, udkig"
+C@ste,[i],[e],26,9,4,0.0,"sameksistere, sygeplejeassistent, rengøringsassistent, undervisningsassistent"
+C@sor,[iː],[i],4,5,4,0.0,"divisor, revisor, rigsrevisor, statsrevisor"
+C@an,[i],[j],5,5,4,1.0,"lian, meridian, valerian, guardian"
+C@n,[ɪ],[ḭː],3,3,3,1.0,"Karin, Yasmin, Dublin"
+C@diu,[ḭː],[i],3,4,3,0.0,"Ægidius, iridium, rubidium"
+C@dni,[e],[i],3,3,3,1.0,"eftersidning, pælesidning, oversidning"
+C@dde,other,[i],3,8,3,1.0,"siddemøbel, siddeplads, hugsiddende"
+C@nes,[i],[iː],11,4,3,1.0,"minestrone, kineser, sanmarinesisk"
+C@tte,[i],[e],27,9,3,0.0,"bittelille, snittebønne, hittepåsom"
+C@x,[i],[e],3,3,3,0.0,"lix, Felix"
+C@vel,[iː],[i],3,10,3,1.0,"cirkulæreskrivelse, agterskrivelse, risstivelse"
+C@vel,[i],[iː],16,3,3,0.0,"beskrivelig, angivelse, rejsebeskrivelse"
+C@tch,[e],[i],3,3,3,0.0,"bitchy, bitch, bitche"
+C@atr,[j],[i],4,3,3,1.0,"geriatri, børnepsykiatri, distriktspsykiatri"
+C@b,[i],[ḭː],7,3,3,1.0,"grib, ådselgrib, gib"
+V@l,[ɪ],other,4,3,3,1.0,"mail, cocktail, rejecocktail"
+C@er,[i],[j],3,6,3,1.0,"malier, arier, imponderabilier"
+C@a,[ɪ],[j],5,5,3,1.0,"Bolivia, Olivia, Silvia"
+C@ka,[ɪ],[i],7,3,3,1.0,"erika, Amerika, Mellemamerika"
+C@lie,[ḭː],[i],4,7,3,1.0,"homilie, Brasilien, imponderabilier"
+C@lla,[e],[i],3,8,3,1.0,"lilla, lyslilla, mørklilla"
+C@m,[æ],[ḭː],3,3,3,1.0,"tudegrim, pilgrim, grim"
+C@det,[i],[iː],3,3,3,1.0,"ensidet, bidet, tosidet"
+C@ps,[i],[e],3,4,3,1.0,"chips, sypigetips, tips"
+C@en,[ɪ],[j],4,4,3,1.0,"Sibirien, Etrurien, Bosnien"
+C@fty,[e],[i],3,3,3,0.0,"fifty, fifty-fifty"
+C@ge,[iː],[ḭː],7,16,3,0.0,"endsige, kejserrige, trådlige"
+V@smo,[ɪ],[i],4,3,3,0.0,"seismogram, seismologisk, seismologi"
+C@ker,[i],[ɪ],7,24,3,0.0,"samtidshistoriker, kyniker, koleriker"
+C@dia,[ḭː],[i],3,3,3,0.0,"obsidian, Lidia"
+C@o,[palatal_marker],[j],3,6,3,1.0,adagio
+C@nse,[ḭː],[e],3,3,3,1.0,"pinsel, Levinsen, Benjaminsen"
+C@s,[e],[ḭː],5,3,3,1.0,hvis
+C@cer,[ɪ],[i],2,2,2,1.0,"prognosticere, prognosticering"
+C@at,[ɪ],[i],3,3,2,1.0,"proletariat, vikariat"
+V@d,[ɪ],[i],2,3,2,1.0,raid
+S@d,[ḭː],[i],2,2,2,0.0,"billed-id, bruger-id"
+C@ans,[ɪ],[j],10,3,2,1.0,"floridiansk, nigeriansk"
+V@nar,other,[i],2,2,2,0.0,"Einarsson, Einar"
+C@ør,[i],[j],3,2,2,1.0,"eksteriør, interiør"
+C@st,[æ],[i],2,21,2,1.0,kommunikationsbrist
+C@sse,[i],[e],17,9,2,0.0,"skilsmissebarn, rødblisset"
+C@ter,[ɪ],[i],2,2,2,1.0,"monitere, monitering"
+C@um,[iː],[j],2,2,2,1.0,"Wium, Vium"
+C@al,[i],[j],10,2,2,0.0,"radial, bilabial"
+C@tru,[iː],[i],2,3,2,0.0,"citrus, citrusfrugt"
+C@tiu,[ḭː],[i],2,2,2,0.0,"litium, Mauritius"
+C@sni,[i],[ḭː],2,3,2,1.0,"tilgrisning, gisning"
+C@sum,[iː],[i],2,2,2,0.0,"visum, visumtvang"
+C@ven,[iː],[i],2,11,2,1.0,"butiksdrivende, naturgiven"
+C@ves,[i],[iː],2,2,2,1.0,"stortrives, mistrives"
+C@sk,[ḭː],[ɪ],2,2,2,1.0,"partisk, upartisk"
+C@sis,[ḭː],[i],5,2,2,0.0,"parisisk, frisisk"
+C@ser,[ɪ],[i],2,2,2,1.0,"solidarisering, solidarisere"
+C@me,other,[iː],2,2,2,1.0,"time, lime"
+C@mik,[ḭː],[i],2,2,2,0.0,"mimiker, pantomimiker"
+C@mel,[ḭː],[iː],3,3,2,0.0,"urimelig, urimelighed"
+C@des,[i],[iː],2,2,2,1.0,"afsides, afsidesliggende"
+C@nde,[iː],[e],2,2,2,1.0,"findeling, findele"
+C@der,other,[i],2,4,2,1.0,"æblecider, insiderhandel"
+C@dda,[e],[i],11,2,2,0.0,"eftermiddag, formiddag"
+C@dde,[e],other,5,2,2,0.0,"indsidder, pælesidder"
+C@me,[ḭː],[iː],2,2,2,1.0,"afrime, besvime"
+C@nde,[æ],[e],2,10,2,1.0,"tamarinde, rinde"
+C@me,[i],[iː],2,2,2,1.0,"centime, privatissime"
+C@ndr,[ḭː],[e],3,2,2,1.0,"morfindrop, benzindrevet"
+C@ne,other,[iː],2,2,2,1.0,"shine, line"
+C@cin,[ḭː],[i],2,2,2,1.0,"ricinus, ricinusolie"
+C@nst,[iː],[e],4,2,2,1.0,"vinstok, maskinstation"
+C@nne,[i],[e],2,2,2,1.0,"Linnea, Stinne"
+C@p,[e],[i],4,12,2,0.5,"kinaflip, grip"
+C@ce,[i],[iː],2,6,2,1.0,"borgerservice, kundeservice"
+C@cul,[ḭː],[i],2,2,2,0.0,"curriculum, curriculum vitae"
+C@pse,[i],[e],4,2,2,1.0,"eklipse, Filipsen"
+C@bni,[iː],[ḭː],2,2,2,1.0,"stribning, slibning"
+C@ndr,[iː],[e],2,3,2,1.0,"vindrossel, maskindrevet"
+C@ngv,[ɪ],[e],3,2,2,1.0,"distingvere, campingvogn"
+C@nol,[ḭː],[i],2,2,2,1.0,"paraffinolie, terpentinolie"
+C@den,[iː],[i],7,28,2,1.0,"elementærviden, videnskabsfolk"
+C@ng,other,[ɪ],2,2,2,1.0,nanking
+C@nma,[ḭː],[i],2,2,2,0.0,"medicinmand, vitaminmangel"
+C@lsk,[iː],[e],2,2,2,1.0,"stilskifte, stilskrivning"
+C@lst,[i],[e],5,3,2,1.0,"Tilst, Tilsted"
+C@les,[iː],[i],2,6,2,0.0,chilesalpeter
+C@ler,[ḭː],[i],2,4,2,1.0,"tamiler, fodhviler"
+C@fic,[ɪ],[i],2,2,2,1.0,"glorificere, glorificering"
+C@fte,[e],[i],3,13,2,1.0,"urostifter, viftepalme"
+C@le,[iː],[ḭː],5,2,2,0.0,"våbenhvile, kampanile"
+C@ldr,[e],[i],4,2,2,0.0,"personskildring, skildre"
+C@get,other,[ḭː],2,2,2,1.0,"bidragsberettiget, fradragsberettiget"
+C@eri,[i],[j],6,4,2,0.0,"plagiering, gnieri"
+C@lde,[ḭː],[i],2,2,2,1.0,"senildemens, senildement"
+C@lke,[i],[e],3,4,2,1.0,"Wilkens, pilke"
+C@mak,[iː],[i],2,4,2,0.0,antiklimaks
+C@lle,[i],[æ],22,7,2,0.0,"rille, grillere"
+C@gdo,[iː],[i],2,2,2,0.0,"detailrigdom, detaljerigdom"
+C@gt,[i],[e],2,5,2,1.0,"leddegigt, gigt"
+C@lat,[ɪ],[i],2,2,2,1.0,gummilatex
+C@gel,[ɪ],[ḭː],2,2,2,1.0,"bemyndigelse, erkyndigelse"
+C@ksa,[i],[e],6,2,2,0.0,"kviksand, præfiksafledning"
+C@kse,[i],[e],7,2,2,1.0,"kiksekage, fikserbillede"
+C@ger,[ḭː],[iː],12,5,2,0.0,"spiger, svigermor"
+C@ges,[i],[iː],2,2,2,1.0,ligesom
+C@kan,[ɪ],[i],2,2,2,1.0,"panamerikanisme, amerikanisme"
+C@ke,[i],other,5,4,2,1.0,"Bennike, buddike"
+C@ke,[ɪ],other,4,4,2,0.5,"maddike, japanræddike"
+C@kel,[ɪ],[i],2,2,2,1.0,"fennikel, fennikelknold"
+C@gno,[e],[i],2,2,2,0.0,"monsignore, chignon"
+C@gni,[iː],[ḭː],5,4,2,1.0,"værdistigning, lønstigning"
+C@gme,[iː],[i],3,2,2,0.5,"paradigmeskifte, paradigmeskift"
+C@is,[ḭː],[i],2,3,2,0.0,"Højriis, Friis"
+C@gts,[ɪ],[e],2,2,2,1.0,"fjendtligtsindet, venligtsindet"
+C@go,[i],[ɪ],2,2,2,0.0,indigo
+C@a,[palatal_marker],[j],2,17,2,1.0,"shia, chia"
+#@lte,[i],[e],4,2,2,0.0,"ilter, ilte"
+#@nje,[e],[i],2,1,1,0.0,injektor
+#@d-k,[ḭː],[i],2,1,1,0.0,id-kort
+#@h,[iː],[i],1,1,1,0.0,ih
+#@kea,[ḭː],[i],1,1,1,0.0,Ikea
+#@ldk,[i],[e],1,1,1,0.0,ildkamp
+#@ldl,[i],[e],2,1,1,0.0,Ildlandet
+#@lin,[iː],[i],1,1,1,0.0,iling
+#@lma,[iː],[i],1,1,1,0.0,ilmarch
+#@lse,[i],[e],2,1,1,0.0,Ilsebil
+#@læg,[i],[e],2,1,1,0.0,ilægning
+#@mmo,[i],[e],2,2,1,0.0,immoralsk
+#@ndu,[i],[e],1,1,1,1.0,induktor
+V@se,[ɪ],other,2,1,1,1.0,Heise
+V@d,[iː],[i],1,1,1,1.0,eid
+V@d,other,[i],1,1,1,1.0,plaid
+V@do,[ɪ],[i],1,1,1,0.0,hokkaido
+V@ds,[ɪ],[i],1,1,1,0.0,aids
+V@ds-,[ɪ],[i],1,1,1,0.0,aids-ramt
+V@dsp,[ɪ],[i],1,1,1,0.0,aidspatient
+V@dsr,[ɪ],[i],1,1,1,0.0,aidsramt
+V@e,[i],[j],1,1,1,0.0,Louie
+V@gre,other,[ɪ],1,1,1,0.0,vinaigre
+V@gui,[ɪ],[i],1,1,1,0.0,hawaiiguitar
+V@kid,other,[i],1,1,1,0.0,aikido
+C@ans,[i],[j],3,1,1,0.0,fijiansk
+C@as,[ḭː],[j],5,1,1,0.0,Elias
+C@as,other,[iː],1,1,1,0.0,bias
+V@lla,[ɪ],[i],1,1,1,0.0,bouillabaisse
+V@lle,[ɪ],other,1,1,1,1.0,ratatouille
+C@gre,[ɪ],[i],2,1,1,1.0,billigrejse
+C@gru,[ɪ],[i],1,1,1,0.0,hurtigrute
+C@gsi,[ḭː],[ɪ],1,1,1,0.0,forligsinstitution
+C@gsk,[i],[ɪ],1,1,1,1.0,kongerigsk
+C@kha,[e],[i],1,1,1,0.0,pikhammer
+C@khu,[æ],[i],1,1,1,0.0,strikhue
+C@gtn,[e],[ɪ],2,3,1,0.0,systemdigtning
+C@gå,[i],[ɪ],1,1,1,0.0,forbigå
+C@hen,[i],[iː],1,1,1,0.0,bihensigt
+C@hju,[ɪ],[i],1,1,1,0.0,gummihjul
+C@hl,[ḭː],[i],2,1,1,0.0,Pihl
+C@hn,[ḭː],[i],1,1,1,0.0,Lihn
+C@hon,[iː],[i],1,1,1,0.0,Gihon
+C@ig,[ḭː],[i],1,1,1,0.0,Siig
+C@il,[ḭː],[i],1,3,1,0.0,Piil
+C@ilg,[iː],[i],1,1,1,0.0,Piilgaard
+C@ks,[i],[e],5,3,1,1.0,kiks
+C@kse,[ɪ],[æ],2,1,1,0.0,Eriksen
+C@kso,[e],[i],1,1,1,0.0,harpiksolie
+C@iti,[palatal_marker],[i],1,1,1,0.0,shiitisk
+C@k,[æ],[i],1,41,1,1.0,møtrik
+C@k,[ɪ],[i],4,6,1,1.0,Jannik
+C@k,[ɪ],[æ],3,3,1,0.0,Hans-Erik
+C@kad,[æ],[i],1,2,1,0.0,frikadelle
+C@kan,[æ],[i],1,2,1,1.0,krikand
+C@im,[ḭː],[i],1,1,1,0.0,Thiim
+C@inb,[iː],[i],1,1,1,0.0,Wiinblad
+C@it,[palatal_marker],[i],1,1,1,0.0,shiit
+C@gne,[iː],[i],1,3,1,0.0,Signe
+C@gne,[iː],[ḭː],2,2,1,0.0,lignelse
+C@gne,[ḭː],[iː],1,1,1,0.0,udligne
+C@gni,[æ],[ḭː],1,1,1,0.0,afrigning
+C@gen,[i],[ḭː],6,2,1,0.0,derigennem
+C@get,[iː],[ḭː],2,3,1,1.0,prestigetab
+C@lbe,[i],[e],3,1,1,1.0,paskvilbeslag
+C@lbl,[iː],[i],1,1,1,0.0,pilblad
+C@lbr,[ḭː],[i],1,1,1,0.0,profilbræt
+C@ld,[e],[i],1,1,1,1.0,skild
+C@kle,[i],[e],1,1,1,1.0,praktikleder
+C@kli,[i],[e],1,3,1,1.0,siklinge
+C@kni,[i],[e],1,1,1,0.0,opkvikning
+C@ko,[i],[ɪ],1,1,1,0.0,Jeriko
+C@kof,[æ],[i],1,1,1,0.0,drikoffer
+C@kol,[e],[i],3,2,1,1.0,Nikolai
+C@kon,[ɪ],[i],1,1,1,1.0,perikon
+C@kos,[ɪ],[i],1,1,1,0.0,studentikos
+C@kpu,[i],[e],1,2,1,0.0,kosmetikpung
+C@ks,[e],[i],1,5,1,1.0,kniks
+C@let,[iː],[i],1,3,1,1.0,hviletid
+C@let,[ḭː],[i],1,3,1,1.0,overilet
+C@kti,[e],[i],1,1,1,1.0,benediktiner
+C@kum,[ɪ],[i],1,1,1,1.0,pædagogikum
+C@kvå,[e],[i],1,1,1,0.0,stikvåben
+C@kær,[e],[i],1,1,1,0.0,slikært
+C@l,[æ],[ḭː],1,1,1,1.0,dril
+C@lan,[iː],[i],1,1,1,1.0,Milan
+C@las,[iː],[i],1,4,1,0.0,bilassistent
+C@lba,[ḭː],[e],1,1,1,1.0,ventilbasun
+C@gsk,[ɪ],[ḭː],1,2,1,0.0,østrigsk
+C@gte,[ḭː],[e],1,1,1,1.0,afvigte
+C@gar,[ɪ],[i],1,1,1,1.0,forskelligartet
+C@gdo,[iː],[ḭː],1,1,1,0.0,artsrigdom
+C@ge,[ɪ],[iː],2,2,1,1.0,Sverige
+C@ge,[ɪ],[ḭː],2,2,1,0.0,erkyndige
+C@lda,[iː],[i],1,1,1,1.0,pildannet
+C@ldb,[i],[e],1,1,1,0.0,vildbasse
+C@ldp,[e],[i],1,4,1,0.0,skildpaddesuppe
+C@ldæ,[iː],[i],1,1,1,0.0,bildæk
+C@le,[i],[iː],1,3,1,1.0,cantabile
+C@le,[ḭː],[iː],2,4,1,1.0,tilsmile
+C@le,other,[iː],1,1,1,1.0,mile
+C@len,[ḭː],[i],1,3,1,1.0,tililende
+C@ler,[iː],[i],1,4,1,1.0,kilerem
+C@giø,[i],[ɪ],3,1,1,0.0,irreligiøs
+C@ere,[i],[j],10,4,1,1.0,mediere
+C@ere,[ɪ],[i],2,2,1,0.0,injurierende
+C@ete,[iː],[i],1,1,1,1.0,Dieter
+C@etr,[iː],[i],1,1,1,0.0,Dietrich
+C@fik,[ɪ],[i],1,1,1,1.0,glorifikation
+C@fta,[e],[i],1,1,1,0.0,stiftamtmand
+C@lsk,[e],[i],1,1,1,0.0,pilskaldet
+C@lsk,[i],[e],1,1,1,1.0,Filskov
+C@lfo,[iː],[e],2,1,1,1.0,pilformet
+C@lfr,[iː],[e],1,1,1,1.0,bilfri
+C@lfæ,[iː],[e],1,1,1,1.0,bilfærge
+C@lhe,[i],[e],1,1,1,0.0,Wilhelmsen
+C@lho,[e],[i],1,3,1,0.0,polititilhold
+C@li,[iː],[i],1,1,1,1.0,swahili
+C@lia,[ḭː],[i],1,3,1,1.0,imponderabilia
+C@lil,[e],[i],1,1,1,0.0,tililende
+C@lin,[iː],[i],1,1,1,0.0,filing
+C@lis,[e],[i],2,1,1,1.0,tilisning
+C@lis,[iː],[i],1,1,1,1.0,bilis
+C@lja,[iː],[i],1,1,1,0.0,biljagt
+C@lje,[ḭː],[i],1,1,1,1.0,profiljern
+C@lju,[e],[i],1,2,1,0.0,tiljuble
+C@el,[ḭː],[palatal_marker],1,2,1,1.0,Thiel
+C@en,[ḭː],[j],1,2,1,1.0,Wien
+C@ene,[i],[j],1,1,1,0.0,alienere
+C@ent,[j],[ɪ],2,2,1,0.0,orientaler
+C@ma,[ɪ],[iː],1,1,1,1.0,anima
+C@mal,[ɪ],[i],1,1,1,1.0,animalsk
+C@mba,[æ],[ḭː],1,1,1,0.0,marimba
+C@lkl,[ḭː],[i],1,1,1,0.0,civilklædt
+C@lku,[ḭː],[i],1,1,1,0.0,civilkurage
+C@ll,[ɪ],[i],1,1,1,1.0,Sangill
+C@lle,[iː],[e],1,1,1,1.0,stilleje
+C@lli,[ḭː],[i],1,1,1,0.0,civilliste
+C@lly,[iː],[i],1,1,1,1.0,billygte
+C@lop,[e],[i],1,1,1,0.0,spilopper
+C@lra,[iː],[i],1,1,1,0.0,bilradio
+C@lre,[ḭː],[i],1,1,1,0.0,eksilregering
+C@mri,[æ],[i],1,1,1,0.0,grimrian
+C@lsl,[e],[i],1,4,1,0.0,utilsløret
+C@lsø,[i],[e],2,1,1,0.0,Eskilsø
+C@lt,[e],[i],2,4,1,1.0,skilt
+C@lto,[iː],[i],1,1,1,0.0,biltog
+C@lud,[ḭː],[i],1,1,1,0.0,bibliofiludgave
+C@løv,[iː],[i],1,1,1,0.0,stiløvelse
+C@m,[ɪ],[ḭː],1,1,1,1.0,kelim
+C@g,[æ],[ɪ],1,2,1,1.0,borerig
+C@g,[ɪ],[ḭː],29,13,1,0.0,arrig
+C@ga,[iː],[ɪ],1,1,1,0.0,superliga
+C@e,[i],[ɪ],1,8,1,1.0,curie
+C@e,[ɪ],[j],4,45,1,0.0,beskæftigelsesministerie
+C@e,[ḭː],[j],3,6,1,0.0,Sofie
+C@efo,[ɪ],[j],1,1,1,1.0,serieforbinde
+C@el,[i],[ɪ],7,2,1,0.0,krigsmateriel
+C@dss,[e],[i],1,1,1,1.0,spidssnudet
+C@dst,[e],[i],6,1,1,0.0,bevidstløs
+C@dte,[i],[e],2,1,1,1.0,hvidte
+C@dtf,[e],[i],1,1,1,0.0,Midtfyn
+C@dtg,[e],[i],1,1,1,0.0,Midtgaard
+C@dti,[e],[i],1,2,1,0.0,midti
+C@nde,other,[e],2,8,1,1.0,byærinde
+C@med,[i],[iː],4,1,1,0.0,Arkimedes
+C@mhi,[iː],[e],1,1,1,0.0,slimhinde
+C@min,other,[i],1,1,1,1.0,timing
+C@mis,[ɪ],[i],1,1,1,1.0,animisme
+C@mis,[ḭː],[i],2,2,1,1.0,pantomimisk
+C@mma,[ḭː],[i],2,1,1,0.0,intimmassage
+C@mnø,[iː],[i],1,1,1,0.0,rimnød
+C@mou,[i],[iː],1,1,1,0.0,limousine
+C@mpi,[iː],[e],2,1,1,0.0,limpind
+C@n,[ḭː],[e],3,7,1,0.0,sin
+C@nan,[e],[i],1,1,1,1.0,skinangreb
+C@nav,[ḭː],[i],1,1,1,1.0,kaninavler
+C@nbj,[iː],[e],1,1,1,0.0,vinbjergsnegl
+C@dtj,[e],[i],1,3,1,0.0,Midtjylland
+C@dtl,[e],[i],1,1,1,0.0,midtlinje
+C@dtn,[e],[i],1,1,1,0.0,midtnormal
+C@dto,[e],[i],1,1,1,0.0,midtover
+C@dde,[e],[i],1,4,1,1.0,eftersidder
+C@del,[i],[iː],7,2,1,0.0,ulidelig
+C@er,[i],[ḭː],4,2,1,0.0,Kier
+C@er,[palatal_marker],[j],1,12,1,1.0,Algier
+C@er,[ḭː],[j],2,2,1,1.0,forbier
+C@die,[ḭː],[i],2,2,1,0.0,præsidie
+C@dig,[i],[iː],2,2,1,0.0,lovstridig
+C@dsf,[e],[i],1,1,1,1.0,spidsformulere
+C@ni,[i],[iː],2,2,1,1.0,mini
+C@ni,[iː],[i],3,4,1,0.0,Eswatini
+C@nie,[ḭː],[i],1,6,1,0.0,abyssinier
+C@nke,[iː],[e],1,1,1,1.0,vinkender
+C@nkl,[iː],[e],1,1,1,1.0,maskinklippe
+C@nli,[iː],[e],2,1,1,0.0,finlitterær
+C@ndr,[æ],[e],2,4,1,1.0,generindre
+C@ndt,other,[e],1,2,1,1.0,tusindtallig
+C@ndy,[iː],[e],2,1,1,0.0,findyrke
+C@ne,[i],[iː],1,1,1,1.0,Nadine
+C@nep,[iː],[i],1,2,1,0.0,kabinepersonale
+C@ner,[iː],[ḭː],1,1,1,0.0,mariner
+C@ng,[i],[ɪ],1,1,1,1.0,entring
+C@mst,[iː],[e],2,1,1,0.0,limsten
+C@mul,[ḭː],[i],1,2,1,1.0,primula
+C@mut,[ɪ],[i],1,1,1,0.0,azimut
+C@chl,[e],[i],1,1,1,0.0,Nichlas
+C@cia,[æ],[i],1,2,1,1.0,fredericianer
+C@cid,[ɪ],[i],1,1,1,0.0,baktericid
+C@cie,[ḭː],[i],1,1,1,1.0,indicie
+C@cis,[ḭː],[i],1,1,1,1.0,patricisk
+C@ciu,[ḭː],[i],2,2,1,0.0,silicium
+C@ck,[i],[e],1,3,1,0.0,kick
+C@ck,[ɪ],[i],1,1,1,0.0,Jannick
+C@nsk,[ḭː],[e],3,1,1,0.0,argentinsk
+C@nte,[iː],[e],1,1,1,1.0,maskintekniker
+C@nge,[e],[ɪ],3,24,1,0.0,Svinninge
+C@nge,[i],[æ],2,1,1,0.0,stringent
+C@nge,[iː],[e],1,2,1,1.0,vingelé
+C@ngr,[i],[e],1,1,1,1.0,singrøn
+C@ngr,[ɪ],[e],1,1,1,1.0,hyssingreb
+C@ngu,[ḭː],[ɪ],1,1,1,0.0,nikotingul
+C@oti,[i],[j],2,1,1,0.0,idiotisk
+C@pba,[e],[i],1,1,1,0.0,vipbar
+C@pel,[ḭː],[i],1,1,1,0.0,multipel
+C@nmo,[iː],[i],1,1,1,0.0,finmotorik
+C@nni,[i],[e],3,1,1,1.0,Vinnie
+C@nos,[iː],[i],1,1,1,0.0,Konstantinos
+C@nri,[ḭː],[i],1,1,1,0.0,gardinring
+C@nse,[i],[e],1,1,1,1.0,Martinsen
+C@nsk,[e],[ḭː],4,3,1,1.0,Minsk
+C@nsk,[iː],[e],2,1,1,0.0,finskytte
+C@nsk,[iː],[ḭː],2,2,1,1.0,finskåren
+C@det,[iː],[i],1,3,1,0.0,dobbeltsidet
+C@dib,[ḭː],[i],1,1,1,0.0,fidibus
+C@ch ,[æ],[i],1,1,1,0.0,Ulrich Thomsen
+C@che,[e],[i],1,1,1,1.0,Blicher
+C@che,[ɪ],[i],1,1,1,1.0,gummicheck
+C@rdi,other,[i],1,1,1,0.0,birdie
+C@re,[ḭː],[iː],1,2,1,1.0,forsire
+C@rek,[iː],[i],1,3,1,1.0,empirekjole
+C@rhj,[iː],[i],1,1,1,0.0,firhjulet
+C@roi,[iː],[i],1,1,1,0.0,giroindbetaling
+C@rre,[iː],[i],5,1,1,0.0,nervepirrende
+C@obr,[iː],[i],1,1,1,0.0,biobrændsel
+C@oge,[iː],[i],1,1,1,0.0,biogeografi
+C@ogr,[i],[j],5,2,1,0.0,autobiografi
+C@ole,[j],[i],1,1,1,1.0,idiolekt
+C@olo,[i],[j],12,1,1,0.0,epidemiologisk
+C@olo,[ɪ],[j],3,1,1,0.0,bakteriologisk
+C@on,[i],[j],10,1,1,0.0,centurion
+C@one,[j],[palatal_marker],1,3,1,1.0,kongestioneret
+C@oni,[i],[palatal_marker],2,3,1,1.0,zionistisk
+C@ote,[iː],[i],2,1,1,1.0,bioterrorisme
+C@bsb,[æ],[i],1,1,1,0.0,ribsbusk
+C@bss,[æ],[i],1,1,1,0.0,ribssaft
+C@bul,[ḭː],[i],1,1,1,0.0,fibula
+C@by,[iː],[i],1,1,1,0.0,Viby
+C@båd,[ɪ],[i],1,1,1,0.0,gummibåd
+C@bån,[ɪ],[i],1,1,1,0.0,gummibånd
+C@c,[ɪ],[i],4,1,1,1.0,metallic
+C@se,[i],[ḭː],2,1,1,0.0,forbise
+C@se,[iː],[ḭː],7,7,1,0.0,revyvise
+C@pni,[i],[e],2,1,1,1.0,sjipning
+C@pof,[e],[i],1,1,1,0.0,ripoff
+C@ps,[ɪ],[i],1,1,1,0.0,turnips
+C@psf,[e],[i],1,1,1,0.0,nipsfigur
+C@pst,[i],[e],3,1,1,0.0,tipstjeneste
+C@pt,[e],[i],1,1,1,0.0,script
+C@ra,[iː],[i],1,3,1,0.0,Samira
+C@rt,other,[i],1,1,1,0.0,flirt
+C@rte,other,[i],1,1,1,1.0,flirte
+C@rup,[ḭː],[i],3,2,1,0.0,ahornsirup
+C@rus,[iː],[i],1,7,1,0.0,antivirusprogram
+C@s,[e],[i],1,3,1,0.0,Nis
+C@s,[ɪ],[ḭː],4,3,1,1.0,gratis
+C@s,[ḭː],[i],4,37,1,0.0,sjapis
+C@sal,[iː],[i],1,1,1,0.0,sisal
+C@sav,[ɪ],[i],1,1,1,0.0,gratisavis
+C@sda,[i],[e],2,1,1,0.0,misdannelse
+C@cko,[æ],[i],1,1,1,0.0,trickoptagelse
+C@col,[e],[i],2,1,1,0.0,Nicolas
+C@dan,[ɪ],[i],1,1,1,0.0,Pontoppidan
+C@bol,[ɪ],[i],1,1,1,0.0,gummibold
+C@bon,[ɪ],[i],1,1,1,0.0,maribonit
+C@bri,[iː],[i],1,3,1,1.0,ekslibris
+C@atr,[i],[j],5,1,1,1.0,distriktspsykiatrisk
+C@ban,[ḭː],[i],1,1,1,0.0,Libanon
+C@be,[ḭː],[iː],5,6,1,1.0,udpibe
+C@bel,[i],[ḭː],1,2,1,1.0,decibel
+C@ben,[iː],[ḭː],1,1,1,0.0,hjertegribende
+C@ber,[i],[iː],4,2,1,0.0,glassliberi
+C@sta,[ɪ],[i],1,1,1,1.0,Usbekistan
+C@ser,[iː],[i],1,10,1,1.0,ceriserød
+C@sfa,[ḭː],[i],1,1,1,0.0,turkisfarvet
+C@she,[e],[i],1,1,1,0.0,vished
+C@sho,[ḭː],[i],1,1,1,0.0,avishold
+C@si,[iː],[i],1,1,1,0.0,Tbilisi
+C@sin,other,[i],1,1,1,1.0,franchising
+C@sk,[æ],[ɪ],1,7,1,1.0,postfrisk
+C@skn,[i],[ɪ],1,1,1,0.0,indpiskning
+C@sla,[ḭː],[i],1,1,1,1.0,Frisland
+C@tae,[iː],[i],1,1,1,0.0,curriculum vitae
+C@tba,[e],[i],1,1,1,0.0,splitbagsæde
+C@te,[i],[iː],1,1,1,0.0,brite
+C@tes,[ɪ],[i],1,1,1,0.0,petitesse
+C@sma,[ḭː],[i],1,1,1,1.0,bevismateriale
+C@sni,[e],[iː],1,1,1,0.0,pisning
+C@sni,[e],[ḭː],1,1,1,1.0,forvisning
+C@sni,[iː],[ḭː],3,2,1,1.0,visning
+C@spa,[ḭː],[i],1,1,1,1.0,avispapir
+C@ssæ,[i],[ɪ],1,2,1,0.0,EU-kommissær
+C@ce,other,[iː],4,2,1,1.0,slice
+C@ch,[e],[i],1,1,1,1.0,Fich
+C@ch,[ɪ],[i],1,1,1,1.0,Jannich
+C@ast,[iː],[i],1,1,1,0.0,triastid
+C@ast,[j],[i],1,1,1,1.0,kiastisk
+C@ate,[j],[i],1,1,1,1.0,tagliatelle
+C@ali,[ɪ],[i],2,2,1,0.0,kulturimperialisme
+C@ame,[iː],[i],1,1,1,0.0,diameter
+C@an,[iː],[j],1,2,1,1.0,Brian
+C@anc,[j],[i],1,4,1,0.0,Bianca
+C@ane,[i],[palatal_marker],2,1,1,0.0,haitianer
+C@ane,[ɪ],[j],11,2,1,0.0,jungianer
+C@tus,[ɪ],[i],1,1,1,1.0,emeritus
+C@umk,[ɪ],[j],2,1,1,0.0,natriumklorid
+C@ste,[ɪ],[i],1,1,1,1.0,gummistempel
+C@sti,[e],[i],1,1,1,1.0,listig
+C@sti,[i],[æ],12,1,1,0.0,Christina
+C@sti,[æ],[i],1,19,1,1.0,Kristi himmelfart
+C@sto,[æ],[i],1,2,1,1.0,kristologisk
+C@str,[ɪ],[i],1,1,1,1.0,spaghettistrop
+C@stt,[i],[e],1,1,1,0.0,buddhisttempel
+C@ta,[iː],[i],1,3,1,1.0,Vita
+C@vit,[ḭː],[i],1,1,1,1.0,festivitas
+C@tet,[iː],[i],1,1,1,1.0,elitetropper
+C@tet,[ɪ],[i],1,1,1,1.0,anciennitet
+C@tni,[e],[i],1,3,1,0.0,afsmitning
+C@ton,[iː],[i],1,1,1,0.0,moskitonet
+C@træ,[ɪ],[i],1,1,1,0.0,gummitræ
+C@tse,[e],[i],1,1,1,1.0,splitsekund
+C@tso,[e],[i],1,1,1,0.0,smitsom
+C@tus,[iː],[i],1,1,1,1.0,ritus
+C@ber,[iː],[ḭː],4,4,1,1.0,griber
+C@ber,[ḭː],[iː],7,4,1,0.0,Ribergaard
+C@bet,[i],[iː],3,1,1,1.0,Tibet
+C@bia,[ḭː],[i],1,1,1,0.0,Namibia
+C@al,[ɪ],[j],4,2,1,0.0,eksterritorial
+C@ali,[i],[j],11,1,1,0.0,kolonialist
+C@ali,[j],[palatal_marker],1,5,1,1.0,bestialitet
+C@æva,[j],[i],1,1,1,0.0,mediæval
+C@øsi,[j],[i],1,3,1,0.0,seriøsitet
+S@n-f,[e],[ḭː],1,1,1,0.0,log-in-forsøg
+V@,[i],other,1,2,1,1.0,acai
+V@,[ɪ],other,2,3,1,0.0,Taipei
+V@blo,[ɪ],[i],1,1,1,0.0,hawaiiblomst
+V@bye,[ɪ],[i],1,1,1,0.0,Eibye
+V@can,[ɪ],[i],1,2,1,0.0,jamaicaner
+V@cha,[ɪ],[i],1,1,1,0.0,Aicha
+C@us,[palatal_marker],[j],1,4,1,1.0,Mauritius
+C@va,[iː],[i],2,1,1,0.0,Liva
+C@van,[iː],[i],1,1,1,0.0,divan
+C@ve,other,[iː],4,2,1,0.0,jive
+C@ves,other,[iː],1,1,1,1.0,liveshow
+C@vie,[ḭː],[i],1,1,1,0.0,endivie
+C@vis,[ḭː],[i],1,1,1,1.0,konvulsivisk
+V@lli,[ɪ],[i],1,1,1,0.0,detaillist
+V@lma,[iː],[i],1,1,1,0.0,Biilmann
+V@lpr,[ɪ],[i],1,3,1,0.0,detailprojektere
+V@mer,[ɪ],[i],1,2,1,0.0,alzheimerpatient
+V@n,[e],[ḭː],2,1,1,1.0,yin
+V@n,[ɪ],[ḭː],1,3,1,1.0,Bahrain
+V@nck,[ɪ],other,1,1,1,0.0,Meincke
+V@ner,[ḭː],other,1,1,1,1.0,ukrainer
+V@net,[æ],[i],1,1,1,0.0,reinette
+V@kti,other,[i],1,1,1,0.0,deiktisk
+V@lga,[iː],[i],1,1,1,0.0,Piilgaard
+V@lif,[ɪ],[i],1,1,1,0.0,Eilif
+C@vo,[iː],[i],1,1,1,0.0,Antananarivo
+C@xer,[e],[i],1,5,1,0.0,remixer
+C@xte,[i],[e],1,1,1,0.0,Sixten
+C@zis,[ḭː],[i],1,1,1,0.0,belizisk
+V@s,[ḭː],other,3,1,1,1.0,skrueis
+#@nju,[e],[i],1,2,1,0.0,injurie
+#@nst,[i],[e],2,1,1,1.0,instruktor
+#@nte,other,[e],1,1,1,1.0,interiør
+#@ntr,[i],[e],1,1,1,1.0,intrinsisk
+#@oni,[j],[i],1,1,1,0.0,ionisering
+#@ran,[iː],[i],1,1,1,0.0,iraner
+#@t,[ḭː],[i],1,1,1,0.0,it
+#@t-m,[ḭː],[e],1,1,1,0.0,it-medarbejder
+V@tte,[ɪ],[i],1,1,1,0.0,fahrenheittermometer
+#@bsv,[i],[e],1,1,1,0.0,Ibsvej
+#@d,[ḭː],[i],1,1,1,0.0,id
+V@ta,[ɪ],[i],1,1,1,0.0,raita
+V@tag,[ɪ],[i],1,1,1,0.0,Freitag
+V@ter,[ɪ],[i],2,1,1,0.0,eksploitere
+#@nge,other,[e],1,1,1,1.0,ingenue
+C@ilm,[iː],[i],1,1,1,0.0,Biilmann
+C@a,[iː],[palatal_marker],3,4,1,0.0,Lucia
+C@abi,[ɪ],[i],1,1,1,0.0,variabilitet
+V@sef,other,[i],1,1,1,0.0,fraisefarvet
+V@sel,other,[ɪ],1,1,1,0.0,chaiselong
+V@sha,[ɪ],[i],1,2,1,0.0,Aisha
+V@sig,[ɪ],[i],1,1,1,0.0,Dreisig
+V@sk,other,[ɪ],1,1,1,1.0,bruneisk
+V@sle,other,[i],1,2,1,0.0,Preisler
+V@ssa,other,[i],1,1,1,0.0,croissant
+V@sso,other,[i],1,2,1,0.0,poissonfordeling
+V@st,[e],[i],4,1,1,1.0,Aaquist
+V@stg,[e],[i],1,1,1,0.0,Quistgaard
+V@str,other,[i],1,3,1,0.0,Aistrup
+V@rob,[æ],[i],1,1,1,0.0,clairobscur
+V@ré,other,[i],1,3,1,0.0,soiré

@@ -1,0 +1,28 @@
+# Restricted data & audio
+data/
+*.wav
+*.mp3
+*.flac
+
+# Models & checkpoints
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Python & macOS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz

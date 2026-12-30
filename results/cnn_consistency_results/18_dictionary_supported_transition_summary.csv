@@ -1,0 +1,85 @@
+﻿leftclass_right3,gold_norm_dictionary_comparison,prediction_norm_dictionary_comparison,n_rows,n_word_targets,n_words,n_towards_major_value,examples
+C@ve,i,iː,28,28,28,0,"indskrive, tilrive, udrive, henrive, udskrive, renskrive, løsrive, bortrive, underskrive, hjemskrive, opdrive, vedblive"
+C@n,i,ḭː,15,15,15,15,"tahin, stødtrin, optrin, alderstrin, løntrin, studietrin, fodtrin, dørtrin, klassetrin, rakettrin, dansetrin, grundtrin"
+C@de,i,iː,11,11,11,11,"skamride, indgnide, nedslide, skambide, underskride, tilride, ihjelbide, opvride, tyndslide, udvide, udsmide"
+C@s,i,ḭː,5,5,5,5,"gis, bis, paris, lis, kis"
+C@se,ḭː,iː,5,5,5,5,"bortvise, tilbagevise, småspise, nedise, anprise"
+C@ven,i,iː,5,5,5,3,"oprivende, eftergivenhed, vanddrivende, opgivenhed, velskrivende"
+C@,i,ḭː,4,4,4,4,"kepi, origami, maki, vi"
+C@be,ḭː,iː,4,4,4,4,"indskibe, indslibe, udpibe, hulslibe"
+C@den,i,iː,4,4,4,0,"fremadskridende, godlidende, indskriden, vandlidende"
+C@ge,ḭː,iː,4,4,4,3,"tilsnige, opstige, overstige, udskrige"
+C@ne,ḭː,iː,4,4,4,4,"udpine, strømline, smågrine, tilsvine"
+C@k,i,e,4,2,2,0,"tik, pik"
+C@ans,i,ɪ,2,2,2,0,"varians, invarians"
+C@cul,ḭː,i,2,2,2,0,"curriculum, curriculum vitae"
+C@del,i,ḭː,2,2,2,0,"udvidelse, udvidelig"
+C@det,i,iː,2,2,2,2,"ensidet, tosidet"
+C@el,i,ɪ,2,2,2,0,"notariel, klimakteriel"
+C@k,e,i,2,2,2,2,"hik, klik"
+C@kke,i,e,2,2,2,2,"tikke, pikke"
+C@ks,i,e,2,2,2,1,"suffiks, kiks"
+C@le,ḭː,iː,2,2,2,2,"påhvile, tilsmile"
+C@nge,i,æ,2,2,2,0,"stringens, stringent"
+C@sle,i,e,2,2,2,0,"hvisle, hvislelyd"
+C@tru,iː,i,2,2,2,0,"citrus, citrusfrugt"
+C@le,iː,ḭː,2,1,1,0,mobile
+#@,i,ḭː,1,1,1,0,i
+#@mma,i,e,1,1,1,0,immanens
+#@mmo,i,e,1,1,1,0,immortelle
+#@nst,i,e,1,1,1,1,instruks
+#@ris,i,iː,1,1,1,0,irisblænde
+#@sak,i,iː,1,1,1,0,isak
+#@sed,i,iː,1,1,1,0,iseddike
+C@atr,j,i,1,1,1,1,geriatri
+C@by,iː,i,1,1,1,0,viby
+C@dde,e,eː,1,1,1,0,stillesidden
+C@del,i,iː,1,1,1,0,sindslidelse
+C@der,i,iː,1,1,1,0,bulbider
+C@e,ḭː,iː,1,1,1,0,svie
+C@ent,j,ɪ,1,1,1,0,orientaler
+C@er,i,ɪ,1,1,1,0,foxterrier
+C@er,i,ḭː,1,1,1,0,kier
+C@etr,iː,i,1,1,1,0,dietrich
+C@g,i,ḭː,1,1,1,0,rig
+C@gen,ḭː,iː,1,1,1,1,megetsigende
+C@ger,ḭː,iː,1,1,1,0,diger
+C@gge,e,æ,1,1,1,0,trigge
+C@gne,iː,ḭː,1,1,1,1,efterligner
+C@gne,ḭː,iː,1,1,1,0,udligne
+C@k t,i,e,1,1,1,0,tik tak
+C@l,i,ḭː,1,1,1,1,tormentil
+C@let,i,iː,1,1,1,0,stilet
+C@lie,ḭː,i,1,1,1,1,brasilien
+C@lik,i,ḭː,1,1,1,0,basilikum
+C@lle,i,æ,1,1,1,0,drille
+C@lst,i,e,1,1,1,1,tilsted
+C@m,i,ḭː,1,1,1,1,kim
+C@me,aɪ,iː,1,1,1,1,time
+C@mme,i,æ,1,1,1,0,trimme
+C@mni,i,æ,1,1,1,0,trimning
+C@n,ɪ,æ,1,1,1,0,chagrin
+C@na,i,iː,1,1,1,1,vagina
+C@ndr,i,e,1,1,1,1,vindrue
+C@ne,aɪ,iː,1,1,1,1,line
+C@nfa,ɛ,e,1,1,1,0,gratinfad
+C@ngs,e,ɪ,1,1,1,1,hennings
+C@ni,iː,i,1,1,1,0,grissini
+C@nsa,i,e,1,1,1,0,minsandten
+C@p,i,e,1,1,1,0,snip
+C@rre,iː,i,1,1,1,0,harmdirrende
+C@s,e,ḭː,1,1,1,1,pis
+C@sal,iː,i,1,1,1,0,sisal
+C@sen,ḭː,iː,1,1,1,0,retvisende
+C@sk,i,e,1,1,1,0,disk
+C@sni,e,ḭː,1,1,1,1,forvisning
+C@sop,i,iː,1,1,1,0,prisopgave
+C@su,iː,i,1,1,1,0,sisu
+C@tne,i,e,1,1,1,0,fitness
+C@tni,e,i,1,1,1,0,afsmitning
+C@tso,e,i,1,1,1,0,smitsom
+C@tte,e,i,1,1,1,1,bittermælk
+C@ves,i,iː,1,1,1,1,stortrives
+C@via,ḭː,i,1,1,1,0,vivian
+V@noa,i,iː,1,1,1,0,quinoa
+V@te,i,iː,1,1,1,0,konduite

@@ -1,0 +1,9 @@
+﻿metric,value
+total_test_rows,39478.0
+raw_exact_match_errors,4954.0
+raw_exact_match_accuracy,0.8745123866457267
+attested_alternatives_conservative,119.0
+dictionary_aware_accuracy_conservative,0.8775267237448705
+attested_alternatives_inclusive,133.0
+dictionary_aware_accuracy_inclusive,0.8778813516388875
+reference_conflict_cases,73.0

@@ -1,0 +1,8 @@
+torch>=2.3
+transformers            # a release with Ministral 3 support; the runs used the latest release on Colab, Dec 2026
+accelerate              # device_map="auto"
+numpy
+pandas
+scipy
+scikit-learn
+tqdm

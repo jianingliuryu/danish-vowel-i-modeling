@@ -1,0 +1,3 @@
+﻿modal_status,n_rows,raw_errors,attested_alternatives,residual_errors,raw_error_rate,residual_error_rate
+modal,28080,1247,18,1229,0.04440883190883191,0.04376780626780627
+nonmodal,4988,2160,74,2086,0.4330392943063352,0.41820368885324777

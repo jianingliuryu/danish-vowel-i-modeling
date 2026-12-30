@@ -1,0 +1,10 @@
+﻿metric,value
+total_prediction_rows,39478.0
+single_gold_correct_rows,34524.0
+single_gold_error_rows,4954.0
+error_rows_with_multiple_dictionary_entry,630.0
+dictionary_supported_error_rows_usable,134.0
+dictionary_supported_error_rows_provisional,44.0
+baseline_single_gold_accuracy,0.8745123866457267
+dictionary_aware_accuracy_usable_current_evidence,0.8779066822027458
+dictionary_aware_accuracy_including_provisional,0.8790212270125133

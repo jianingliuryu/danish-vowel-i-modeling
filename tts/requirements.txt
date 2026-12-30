@@ -1,0 +1,21 @@
+# Core: phone recognizer (prepare_danpass, pretrain_ssl, train_ctc, evaluate, transcribe)
+torch>=2.3
+transformers>=4.40
+peft>=0.10                      # train_ctc.py --lora-r
+huggingface_hub
+numpy
+scipy
+soundfile
+pandas
+openpyxl                        # prepare_danpass.py reads monologues.xlsx / dialogues.xlsx
+
+# Scoring and analysis (pr_run w2v2_espeak, pr_score, eval_tts_classification, analyze_*, compare_cnn_tts)
+scikit-learn
+librosa                         # pr_run.py: resampling audio that is not 16 kHz
+
+# Optional backends for pr_run.py (install in separate environments if needed):
+# allosaurus                    # --recognizer allosaurus (DanPASS evaluation only)
+# onnxruntime                   # --recognizer zipa (DanPASS evaluation only)
+# lhotse                        # --recognizer zipa
+# espnet                        # --recognizer powsm (not used in the paper)
+# espnet_model_zoo              # --recognizer powsm (not used in the paper)
